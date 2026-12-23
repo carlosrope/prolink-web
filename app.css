@@ -1,7 +1,7 @@
-/* ProLink365 — estilos compartidos de las demos de software a la medida (tableros y aplicaciones). */
+/* ProLink365: estilos compartidos de las demos de software a la medida (tableros y aplicaciones). */
 .app { background: var(--card); border: 1px solid var(--border); border-radius: 18px; padding: 1.3rem; max-width: 1140px; margin: 0 auto; }
 .app-head { display: flex; justify-content: space-between; align-items: center; gap: 1rem; flex-wrap: wrap; }
-.app-head b { display: block; font-family: 'Syne', sans-serif; font-size: 1.1rem; }
+.app-head b { display: block; font-family: 'Sora', sans-serif; font-size: 1.1rem; }
 .app-head small { color: var(--gray); font-size: 0.8rem; }
 .app-kpis { grid-template-columns: repeat(auto-fit, minmax(min(150px, 100%), 1fr)); }
 @media (max-width: 600px) { .app { padding: 1rem 0.85rem; } .app-kpis { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0.5rem; } .app-kpis .kpi { padding: 0.65rem; } .app-kpis .kpi b { font-size: 1.25rem; } }
@@ -14,7 +14,7 @@
 .tabs button { background: none; border: none; border-bottom: 2px solid transparent; color: var(--gray); padding: 0.6rem 0.8rem; font-family: 'DM Sans', sans-serif; font-size: 0.9rem; cursor: pointer; white-space: nowrap; }
 .tabs button[aria-selected="true"] { color: var(--green); border-bottom-color: var(--green); }
 .tab-body { padding-top: 1.1rem; min-height: 300px; }
-.app h4 { font-family: 'Syne', sans-serif; font-size: 0.95rem; margin-bottom: 0.6rem; }
+.app h4 { font-family: 'Sora', sans-serif; font-size: 0.95rem; margin-bottom: 0.6rem; }
 .dos { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(320px, 100%), 1fr)); gap: 1.2rem; align-items: start; }
 .dos > * { min-width: 0; }
 .wa { background: #005c4b; border-radius: 12px; border-top-left-radius: 3px; padding: 0.7rem 0.85rem 0.45rem; font-size: 0.88rem; white-space: pre-line; max-width: 460px; }
@@ -28,7 +28,7 @@
 .lista-alertas li:hover, .lista-alertas li.sel { border-color: var(--green); }
 .lista-alertas li b { color: var(--white); font-weight: 500; }
 .detalle { background: rgba(0,0,0,0.18); border: 1px solid var(--border); border-radius: 14px; padding: 1rem; font-size: 0.88rem; color: #d3e0d8; }
-.detalle h5 { font-family: 'Syne', sans-serif; font-size: 1rem; color: var(--white); margin-bottom: 0.4rem; }
+.detalle h5 { font-family: 'Sora', sans-serif; font-size: 1rem; color: var(--white); margin-bottom: 0.4rem; }
 .detalle svg { width: 100%; height: auto; display: block; margin: 0.4rem 0 0.6rem; }
 .detalle p + p { margin-top: 0.5rem; }
 .detalle b { color: var(--white); font-weight: 500; }

@@ -1,34 +1,33 @@
 <!DOCTYPE html>
-<html lang="es">
+<html lang="es-MX">
 <head>
   <!-- Google Analytics (GA4) -->
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-W8Z92XH9RN"></script>
   <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-W8Z92XH9RN');</script>
   <meta charset="UTF-8"/>
-  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-  <script id="guarda-reveal">(function(d,w){if(!('IntersectionObserver' in w))return;var h=d.documentElement;h.classList.add('js');function off(){h.classList.remove('js')}w.addEventListener('error',off);setTimeout(function(){if(!w.prolinkListo)off()},3000);})(document,window)</script>
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"/>
   <link rel="icon" href="favicon.ico" sizes="any"/>
   <link rel="icon" type="image/svg+xml" href="favicon.svg"/>
   <link rel="apple-touch-icon" href="apple-touch-icon.png"/>
   <link rel="manifest" href="site.webmanifest"/>
   <meta name="theme-color" content="#f6f5f0"/>
-  <title>De una nota de voz a un manual — Ejemplo del taller · ProLink365</title>
+  <title>De una nota de voz a un manual | ProLink365</title>
   <meta name="description" content="Ejemplo del taller &quot;IA en tu puesto&quot;: el encargado cuenta su proceso en una nota de voz, la IA lo convierte en un manual con pasos, revisiones y mensajes para el cliente, y deja anotado lo que el dueño debe decidir."/>
   <link rel="canonical" href="https://prolink365.com.mx/ejemplo-manual.html"/>
-  <meta property="og:title" content="De una nota de voz a un manual — ProLink365"/>
+  <meta property="og:title" content="De una nota de voz a un manual | ProLink365"/>
   <meta property="og:description" content="Ejemplo del taller &quot;IA en tu puesto&quot;: el encargado cuenta su proceso en una nota de voz, la IA lo convierte en un manual con pasos, revisiones y mensajes para el cliente, y deja anotado lo que el dueño debe decidir."/>
   <meta property="og:type" content="website"/>
   <meta property="og:url" content="https://prolink365.com.mx/ejemplo-manual.html"/>
-  <meta property="og:image" content="https://prolink365.com.mx/og-image.png"/>
+  <meta property="og:image" content="https://prolink365.com.mx/og-image.png?v=2"/>
   <meta property="og:image:width" content="1200"/>
   <meta property="og:image:height" content="630"/>
-  <meta property="og:image:alt" content="ProLink365 · Automatización empresarial con IA"/>
+  <meta property="og:image:alt" content="ProLink365: te llenamos la agenda"/>
   <meta name="twitter:card" content="summary_large_image"/>
-  <meta name="twitter:image" content="https://prolink365.com.mx/og-image.png"/>
+  <meta name="twitter:image" content="https://prolink365.com.mx/og-image.png?v=2"/>
   <link rel="preconnect" href="https://fonts.googleapis.com"/>
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
-  <link href="https://fonts.googleapis.com/css2?family=Sora:wght@500;600;700;800&family=DM+Sans:wght@300;400;500;600&family=Orbitron:wght@600&display=swap" rel="stylesheet" media="print" onload="this.media='all'"/><noscript><link href="https://fonts.googleapis.com/css2?family=Sora:wght@500;600;700;800&family=DM+Sans:wght@300;400;500;600&family=Orbitron:wght@600&display=swap" rel="stylesheet"/></noscript>
-  <link rel="stylesheet" href="prolink.css?v=claro1"/>
+  <link href="https://fonts.googleapis.com/css2?family=Sora:wght@600;700;800&family=DM+Sans:wght@400;500;600;700&family=Orbitron:wght@600&display=swap" rel="stylesheet" media="print" onload="this.media='all'"/><noscript><link href="https://fonts.googleapis.com/css2?family=Sora:wght@600;700;800&family=DM+Sans:wght@400;500;600;700&family=Orbitron:wght@600&display=swap" rel="stylesheet"/></noscript>
+  <link rel="stylesheet" href="prolink.css?v=dic26"/>
   <style>
     .flujo { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(240px, 100%), 1fr)); gap: 1rem; }
     .voz { background: var(--card); border: 1px solid var(--border); border-radius: 16px; padding: 1.4rem 1.5rem; max-width: 780px; }
@@ -66,23 +65,15 @@
   </style>
 </head>
 <body>
-  <nav class="top" aria-label="Principal">
-    <a class="logo" href="index.html"><svg class="logo-sim" viewBox="12 9 38 46" aria-hidden="true"><path d="M19 48V16l23 6-12 12"/><circle cx="19" cy="48" r="5.5"/><circle cx="19" cy="16" r="5.5"/><circle class="g" cx="42" cy="22" r="6.5"/><circle cx="30" cy="34" r="5.5"/></svg>ProLink<span>365</span></a>
-    <ul class="nav-links">
-      <li><a href="index.html#servicios">Servicios</a></li>
-      <li><a href="index.html#sectores">Sectores</a></li>
-      <li><a href="index.html#demos">Demos</a></li>
-      <li><a href="taller-ia.html">Taller de IA</a></li>
-      <li><a href="index.html#como-trabajamos">Cómo trabajamos</a></li>
-      <li class="mobile-only"><a href="#contacto">Quiero el taller</a></li>
-    </ul>
-    <a href="#contacto" class="nav-cta desktop">Quiero el taller</a>
-    <button class="nav-toggle" aria-label="Abrir menú" aria-expanded="false">☰</button>
-  </nav>
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="wa" viewBox="0 0 24 24"><path fill="currentColor" d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></symbol><symbol id="lg" viewBox="12 9 38 46"><path d="M19 48V16l23 6-12 12" fill="none" stroke="var(--n,#0d8a4f)" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round" opacity=".55"/><g fill="var(--n,#0d8a4f)"><circle cx="19" cy="48" r="5.5"/><circle cx="19" cy="16" r="5.5"/><circle cx="30" cy="34" r="5.5"/></g><circle cx="42" cy="22" r="6.5" fill="var(--c,#121815)"/></symbol></svg>
+  <header class="pl-nav"><div class="pl-w">
+    <a class="pl-logo" href="index.html" aria-label="ProLink365, inicio"><svg aria-hidden="true"><use href="#lg"/></svg><span>ProLink<b>365</b></span></a>
+    <button type="button" class="pl-abre" aria-expanded="false" aria-controls="pl-menu">Menú</button>
+    <nav class="pl-menu" id="pl-menu" aria-label="Principal"><a href="index.html#como">Cómo funciona</a><a href="index.html#caso">Un caso real</a><a href="index.html#cobro">Cómo cobramos</a><a href="index.html#mas">Otros servicios</a><a href="index.html#dudas">Preguntas</a><a class="pl-wa" data-wa="menu" href="https://wa.me/526681305828?text=Hola%20Carlos%2C%20quiero%20m%C3%A1s%20informaci%C3%B3n%20sobre%20ProLink365." target="_blank" rel="noopener">WhatsApp</a></nav>
+  </div></header>
 
   <header class="hero compact">
-    <div class="orb"></div>
-    <div class="hero-badge">Ejemplo del taller · Joyería ficticia</div>
+    <div class="hero-badge">Ejemplo del taller: Joyería ficticia</div>
     <h1>De una nota de voz <em>a un manual</em></h1>
     <p class="hero-sub">Así documentamos un proceso con IA en el taller: el encargado lo cuenta como se lo explicaría a un aprendiz, la IA lo ordena y el dueño decide lo que la IA no sabe.</p>
     <div class="hero-actions">
@@ -92,17 +83,17 @@
   </header>
 
   <section id="nota" style="padding-bottom:3rem;">
-    <div class="section-tag reveal">Paso 1 · La nota de voz</div>
+    <div class="section-tag reveal">Paso 1. La nota de voz</div>
     <h2 class="reveal">Se cuenta como se hace,<br/><em>sin preparar nada</em></h2>
     <p class="section-sub reveal">El encargado de taller grabó cómo atienden un pedido personalizado. Así quedó la transcripción, tal cual.</p>
     <div class="voz reveal">
-      <div class="cab"><span aria-hidden="true">🎙️</span><b>Nota de voz · 1:50</b><span class="onda" aria-hidden="true"><i style="height:8px"></i><i style="height:14px"></i><i style="height:22px"></i><i style="height:12px"></i><i style="height:26px"></i><i style="height:18px"></i><i style="height:10px"></i><i style="height:20px"></i><i style="height:28px"></i><i style="height:16px"></i><i style="height:9px"></i><i style="height:24px"></i><i style="height:13px"></i><i style="height:21px"></i><i style="height:7px"></i><i style="height:17px"></i><i style="height:27px"></i><i style="height:11px"></i><i style="height:19px"></i><i style="height:23px"></i><i style="height:9px"></i><i style="height:15px"></i><i style="height:25px"></i><i style="height:12px"></i><i style="height:6px"></i><i style="height:18px"></i><i style="height:22px"></i><i style="height:10px"></i><i style="height:16px"></i><i style="height:8px"></i></span></div>
+      <div class="cab"><span aria-hidden="true">🎙️</span><b>Nota de voz, 1:50</b><span class="onda" aria-hidden="true"><i style="height:8px"></i><i style="height:14px"></i><i style="height:22px"></i><i style="height:12px"></i><i style="height:26px"></i><i style="height:18px"></i><i style="height:10px"></i><i style="height:20px"></i><i style="height:28px"></i><i style="height:16px"></i><i style="height:9px"></i><i style="height:24px"></i><i style="height:13px"></i><i style="height:21px"></i><i style="height:7px"></i><i style="height:17px"></i><i style="height:27px"></i><i style="height:11px"></i><i style="height:19px"></i><i style="height:23px"></i><i style="height:9px"></i><i style="height:15px"></i><i style="height:25px"></i><i style="height:12px"></i><i style="height:6px"></i><i style="height:18px"></i><i style="height:22px"></i><i style="height:10px"></i><i style="height:16px"></i><i style="height:8px"></i></span></div>
       <p>A ver, ¿cómo le hacemos con un pedido especial? Mira, normalmente el cliente llega o manda WhatsApp con una foto: que quiere un anillo así, o una medalla con el nombre del niño, lo que sea. Primero le preguntamos qué metal, si oro de diez o de catorce, o plata, porque de eso depende todo el precio. Y la medida, la talla del anillo, que muchas veces no la saben, entonces les decimos que vengan a medirse con el anillador.</p><p>Luego yo calculo más o menos cuántos gramos va a llevar y le damos el precio con el gramo del día, más la hechura, más la piedra si lleva. Ah, y antes de empezar se deja el cincuenta por ciento de anticipo, eso siempre; si no, no arrancamos.</p><p>Ya con el anticipo hago el dibujo o la cera, depende, y si es algo muy especial se le manda foto de la cera al cliente para que diga que sí. Eso a veces se nos pasa y luego el cliente dice que no era así… Después va a fundición, se limpia, se ajusta la medida; si lleva piedras se engastan, se pule, y si es oro blanco lleva el baño de rodio. El grabado va al final.</p><p>Lo reviso yo antes de entregarlo: que no tenga poros, que la piedra no se mueva, que la medida sea la que pidió. Y ya le avisamos que está lista, paga lo que falta y se le da su nota con la garantía. Normalmente son como diez días; quince si hay mucho trabajo o si es para diciembre.</p>
     </div>
   </section>
 
   <section id="instruccion" style="padding-top:2rem;padding-bottom:3rem;">
-    <div class="section-tag reveal">Paso 2 · La instrucción</div>
+    <div class="section-tag reveal">Paso 2. La instrucción</div>
     <h2 class="reveal">Una instrucción clara:<br/><em>rol, contexto, tarea y formato</em></h2>
     <p class="section-sub reveal">Es la estructura que practicamos en el taller. La regla más importante: si algo falta, la IA no lo inventa; lo pregunta.</p>
     <div class="prompt reveal">
@@ -112,11 +103,11 @@
   </section>
 
   <section id="manual" style="padding-top:2rem;">
-    <div class="section-tag reveal">Paso 3 · El manual</div>
+    <div class="section-tag reveal">Paso 3. El manual</div>
     <h2 class="reveal">Lo que entregó la IA,<br/><em>listo para revisar</em></h2>
     <div class="manual reveal">
       <h3 style="font-size:1.3rem;">Manual: pedido personalizado</h3>
-      <div class="meta"><span><b>Joyería Demo</b> · versión 1, por revisar</span><span><b>Tiempo:</b> Alrededor de 10 días; hasta 15 con mucho trabajo o en diciembre (según la nota de voz).</span></div>
+      <div class="meta"><span><b>Joyería Demo</b>, versión 1, por revisar</span><span><b>Tiempo:</b> Alrededor de 10 días; hasta 15 con mucho trabajo o en diciembre (según la nota de voz).</span></div>
       <div class="flujo" style="margin-bottom:1.3rem;">
         <article class="card"><h3>Objetivo</h3><p>Que todo pedido especial se cotice, se apruebe y se entregue igual, sin importar quién lo atienda.</p></article>
         <article class="card"><h3>Quién participa</h3><ul><li><b style="color:var(--white);font-weight:500;">Mostrador:</b> atiende al cliente, cobra y avisa.</li><li><b style="color:var(--white);font-weight:500;">Encargado de taller:</b> cotiza, fabrica y revisa la pieza.</li></ul></article>
@@ -132,7 +123,7 @@
   <div class="full-divider"></div>
 
   <section id="preguntas">
-    <div class="section-tag reveal">Paso 4 · Lo que decide el dueño</div>
+    <div class="section-tag reveal">Paso 4. Lo que decide el dueño</div>
     <h2 class="reveal">Lo que la IA <em>no inventó</em></h2>
     <p class="section-sub reveal">La nota de voz no decía estas cosas. En lugar de rellenarlas, la IA las dejó como preguntas. Se contestan en 15 minutos con el dueño y el manual queda completo.</p>
     <ol class="preguntas reveal"><li>Si el peso final sale distinto al calculado, ¿se ajusta el precio o se respeta la cotización?</li><li>¿Se devuelve el anticipo si el cliente no aprueba la cera o se arrepiente?</li><li>¿Quién decide cuándo una pieza es «muy especial» y necesita aprobación de la cera?</li><li>¿Dónde se anota el pedido: libreta, nota impresa o el chat?</li><li>¿Qué cubre la garantía y por cuánto tiempo?</li><li>¿Cuánto tiempo se guarda una pieza que nadie recoge?</li><li>Los 10 a 15 días, ¿son hábiles o naturales?</li></ol>
@@ -163,17 +154,25 @@
     <p class="small muted reveal" style="margin-top:1.4rem;">La joyería, la nota de voz y el manual de esta página son un ejemplo ficticio.</p>
   </div>
 
-  <footer>
-    <p><strong>ProLink365</strong> · Automatización empresarial con IA · Los Mochis, Sinaloa, México</p>
-    <p style="margin-top:0.4rem;"><a href="mailto:carlosrope@prolink365.com.mx" style="color:var(--gray);text-decoration:none;">carlosrope@prolink365.com.mx</a></p>
-    <nav aria-label="Más"><a href="index.html">Inicio</a><a href="index.html#demos">Demos</a><a href="privacidad.html">Política de Privacidad</a><a href="terminos.html">Términos de Servicio</a></nav>
-    <p class="small" style="margin-top:0.8rem;">© <span data-year>2026</span> ProLink365</p>
-  </footer>
-
-  <a class="wa-float" href="https://wa.me/526681305828?text=Hola%2C%20vi%20el%20ejemplo%20del%20manual%20hecho%20con%20IA%20y%20me%20interesa%20el%20taller%20para%20mi%20equipo" target="_blank" rel="noopener" aria-label="Escribir por WhatsApp">
-    <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
-  </a>
-  <script src="prolink.js"></script>
+  <footer class="pl-pie"><div class="pl-w">
+    <a class="pl-logo" href="index.html" aria-label="ProLink365, inicio"><svg aria-hidden="true"><use href="#lg"/></svg><span>ProLink<b>365</b></span></a>
+    <div class="pl-co">
+      <a data-wa="pie" href="https://wa.me/526681305828?text=Hola%20Carlos%2C%20quiero%20m%C3%A1s%20informaci%C3%B3n%20sobre%20ProLink365." target="_blank" rel="noopener">WhatsApp 668 130 5828</a>
+      <a href="mailto:carlosrope@prolink365.com.mx">carlosrope@prolink365.com.mx</a>
+      <a href="demos.html">Todas las demos</a>
+      <a href="paginas-web.html">Páginas web</a>
+      <a href="recepcionista.html">Recepcionista por teléfono</a>
+      <a href="agente-ia.html">Asistente digital y CRM</a>
+      <a href="taller-ia.html">Taller de IA para tu equipo</a>
+      <a href="https://www.instagram.com/prolink.365" target="_blank" rel="noopener">Instagram</a>
+      <a href="https://www.facebook.com/ProLink365" target="_blank" rel="noopener">Facebook</a>
+      <a href="privacidad.html">Política de privacidad</a>
+      <a href="terminos.html">Términos de servicio</a>
+    </div>
+    <p>© <span data-year>2026</span> ProLink365. Los Mochis, Sinaloa.</p>
+  </div></footer>
+  <div class="pl-bar"><a data-wa="barra" href="https://wa.me/526681305828?text=Hola%20Carlos%2C%20quiero%20m%C3%A1s%20informaci%C3%B3n%20sobre%20ProLink365." target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#wa"/></svg>Escribir por WhatsApp</a></div>
+  <script src="prolink.js?v=dic26"></script>
   <script>
     document.getElementById('copiar').addEventListener('click', async e => {
       const b = e.currentTarget, txt = [...document.querySelectorAll('.prompt dt')].map(dt => dt.textContent + ': ' + dt.nextElementSibling.textContent).join('\n');
