@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>ProLink365: asistente digital para tu WhatsApp y anuncios que traen clientes</title>
-<meta name="description" content="Contestamos el WhatsApp de tu negocio al momento, de día y de noche, y te traemos más mensajes con anuncios en Facebook e Instagram.">
+<title>ProLink365: un vendedor digital en tu WhatsApp</title>
+<meta name="description" content="Contesta, da tus precios y le da seguimiento a cada cliente hasta que paga. Míralo funcionar en un ejemplo.">
 <link rel="canonical" href="https://prolink365.com.mx/">
 <meta name="theme-color" content="#f6f5f0">
 <link rel="icon" href="favicon.ico" sizes="any">
@@ -12,7 +12,7 @@
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
 <link rel="manifest" href="site.webmanifest">
 <meta property="og:title" content="Se te van clientes por no contestar">
-<meta property="og:description" content="Contestamos el WhatsApp de tu negocio al momento, de día y de noche, y te traemos más mensajes con anuncios en Facebook e Instagram.">
+<meta property="og:description" content="Contesta, da tus precios y le da seguimiento a cada cliente hasta que paga. Míralo funcionar en un ejemplo.">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="es_MX">
 <meta property="og:url" content="https://prolink365.com.mx/">
@@ -27,7 +27,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Sora:wght@700;800&family=DM+Sans:wght@400;600;700&family=Orbitron:wght@600&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
 <noscript><link href="https://fonts.googleapis.com/css2?family=Sora:wght@700;800&family=DM+Sans:wght@400;600;700&family=Orbitron:wght@600&display=swap" rel="stylesheet"></noscript>
 <script type="application/ld+json">
-{"@context":"https://schema.org","@graph":[{"@type":"ProfessionalService","@id":"https://prolink365.com.mx/#negocio","name":"ProLink365","url":"https://prolink365.com.mx/","image":"https://prolink365.com.mx/og-image.png","logo":"https://prolink365.com.mx/apple-touch-icon.png","description":"Asistente digital que contesta el WhatsApp de tu negocio y anuncios en Facebook e Instagram que traen clientes.","telephone":"+526681305828","email":"carlosrope@prolink365.com.mx","address":{"@type":"PostalAddress","addressLocality":"Los Mochis","addressRegion":"Sinaloa","addressCountry":"MX"},"areaServed":"MX","sameAs":["https://www.instagram.com/prolink.365","https://www.facebook.com/ProLink365"]}]}
+{"@context":"https://schema.org","@graph":[{"@type":"ProfessionalService","@id":"https://prolink365.com.mx/#negocio","name":"ProLink365","url":"https://prolink365.com.mx/","image":"https://prolink365.com.mx/og-image.png","logo":"https://prolink365.com.mx/apple-touch-icon.png","description":"Vendedor digital para el WhatsApp de tu negocio y anuncios en Facebook e Instagram que traen clientes.","telephone":"+526681305828","email":"carlosrope@prolink365.com.mx","address":{"@type":"PostalAddress","addressLocality":"Los Mochis","addressRegion":"Sinaloa","addressCountry":"MX"},"areaServed":"MX","sameAs":["https://www.instagram.com/prolink.365","https://www.facebook.com/ProLink365"]}]}
 </script>
 <script>
 /* Enlaces viejos a secciones que ahora viven en otra página. */
@@ -92,6 +92,23 @@ button{font:inherit;color:inherit;cursor:pointer;touch-action:manipulation}
 .bar.on{transform:none;visibility:visible}.bar .bw{min-height:52px}
 @media(min-width:860px){.bar{display:none}}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+
+/* Tablero del vendedor digital */
+.sw{display:grid;grid-template-columns:1fr 1fr;background:#e9e6db}
+.sw button{border:0;background:none;min-height:50px;font-weight:600;color:var(--gris);font-size:1rem;white-space:nowrap}
+.sw button[aria-pressed=true]{background:var(--papel);color:var(--tinta);font-weight:700}
+.sw button:focus-visible{outline-offset:-4px}
+.emb{position:relative;background:var(--tinta);padding:12px 8px;color:#a9b4ae}
+.emb ol{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(4,1fr);text-align:center;font-size:.86rem;font-weight:600;line-height:1.3}
+.emb .on{color:#fff}
+.tj{display:block;background:var(--papel);color:var(--tinta);border-radius:8px;padding:7px 4px;font-weight:700;font-size:.86rem;line-height:1.2;text-align:center;transition:background .3s}
+.tj small{display:block;font-weight:400;font-size:.82rem;color:var(--gris)}
+@media(max-width:345px){.emb ol{font-size:.72rem}.tj{font-size:.8rem}.tj small{font-size:.76rem}}
+.tj.ya{background:var(--neon)}.tj.ya small{color:var(--tinta)}
+.lis.pla a{align-items:baseline}
+.pla strong{font:800 clamp(1.3rem,5.8vw,1.85rem)/1.12 var(--tit);letter-spacing:-.04em;white-space:nowrap}
+.pla span{grid-column:1/-1}
+.nota{margin-top:16px;color:var(--gris)}
 .hero{padding-top:clamp(26px,6vw,70px)}
 .hero .bw{margin-top:22px}
 .neg{--b:var(--tinta);position:relative;margin:24px -20px 0;padding:0 12px 28px;background:linear-gradient(var(--crema) 0 34%,transparent 34%)}
@@ -99,10 +116,6 @@ button{font:inherit;color:inherit;cursor:pointer;touch-action:manipulation}
 .neg::after{background:var(--hondo);opacity:0;transition:opacity .9s}
 .neg.con::after{opacity:1}
 .buz{background:var(--papel);border-radius:14px;overflow:hidden;box-shadow:0 0 0 1px rgba(18,24,21,.08)}
-.sw{display:grid;grid-template-columns:1fr 1fr;background:#e9e6db}
-.sw button{border:0;background:none;min-height:50px;font-weight:600;color:var(--gris);font-size:1rem;white-space:nowrap}
-.sw button[aria-pressed=true]{background:var(--papel);color:var(--tinta);font-weight:700}
-.sw button:focus-visible{outline-offset:-4px}
 .cta{padding:16px 16px 12px;font:800 1.42rem/1.1 var(--tit);letter-spacing:-.04em;color:var(--rojo)}
 .con .cta{color:var(--hondo)}
 .buz li{display:grid;grid-template-columns:44px minmax(0,1fr) auto;gap:2px 12px;align-items:center;align-content:center;min-height:68px;padding:8px 16px;border-top:1px solid #ece9df}
@@ -139,6 +152,30 @@ button{font:inherit;color:inherit;cursor:pointer;touch-action:manipulation}
 .yo .w{display:grid;gap:30px}
 .yo .bw{margin-top:24px}
 @media(min-width:760px){.yo .w{grid-template-columns:1fr minmax(0,420px);align-items:center;gap:70px}}
+
+.txt .otro{display:flex;align-items:center;justify-content:center;min-height:48px;margin-top:6px;font-weight:600;text-underline-offset:4px}
+@media(min-width:860px){.txt .otro{display:inline-flex;margin:22px 0 0 22px;min-height:60px;vertical-align:top}}
+.velo{background:var(--papel);border-bottom:1px solid var(--linea);scroll-margin-top:40px}
+.tab{margin-top:26px;border:2px solid var(--tinta);border-radius:16px;overflow:hidden;background:var(--papel)}
+.tab .emb{padding-bottom:68px}
+.mv{position:absolute;left:8px;bottom:10px;width:calc((100% - 16px)/4);padding:0 2px;transform:translateX(calc(var(--e,0)*100%));transition:transform .6s cubic-bezier(.3,1.25,.4,1)}
+.cv{height:304px;overflow-y:auto;background:#efeae2;padding:14px 12px;display:flex;flex-direction:column;gap:8px;font-size:1rem}
+.cv>:first-child{margin-top:auto}
+.cv p{max-width:86%;width:fit-content;background:#fff;border-radius:10px;padding:8px 12px;line-height:1.35}
+.cv .o{background:#d9fdd3;align-self:flex-end}
+.cv time{display:block;font-size:.84rem;color:#5b6a64;text-align:right;margin-top:1px}
+.cv .d{align-self:center;background:#dcd6ca;font-size:.9rem;font-weight:600;padding:5px 12px}
+.cv .ad{display:block;margin-top:6px;padding:8px 10px;background:#eef1ee;border-radius:7px;font-weight:600}
+.cv .es{color:#5b6a64}
+.fi{margin:0;padding:8px 16px 0}
+.fi div{display:grid;grid-template-columns:64px minmax(0,1fr);gap:10px;padding:8px 0;border-bottom:1px solid #ece9df;line-height:1.3;font-size:1rem}
+.fi dt{color:var(--gris)}.fi dd{margin:0;font-weight:600;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.fi .toca{color:var(--rojo)}
+.ac{display:block;width:calc(100% - 28px);margin:14px;min-height:56px;border:0;border-radius:12px;background:var(--tinta);color:#fff;font-weight:700;font-size:1.08rem}
+.ac:disabled{background:#e9e6db;color:var(--gris);cursor:default;font-weight:600}
+.ac.toca{background:var(--neon);color:var(--tinta)}
+.ej{margin-top:12px;color:var(--gris);font-size:.96rem}
+@media(min-width:860px){.velo .w{display:grid;grid-template-columns:1fr minmax(0,520px);gap:70px;align-items:center}.tab{margin:0}.cv{height:330px}}
 </style>
 </head>
 <body>
@@ -153,8 +190,8 @@ button{font:inherit;color:inherit;cursor:pointer;touch-action:manipulation}
 <section class="hero" id="inicio"><div class="w">
   <div class="txt">
     <h1>Se te van clientes por no contestar</h1>
-    <p class="sub">Nuestro asistente digital contesta tu WhatsApp al momento, también de noche. Tú solo cierras la venta.</p>
-    <a class="bw" data-wa="portada" href="https://wa.me/526681305828?text=Hola%20Carlos%2C%20quiero%20el%20asistente%20digital%20para%20mi%20negocio.%20Es%20de%3A%20" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#wa"/></svg>Quiero mi asistente digital</a>
+    <p class="sub">Ponemos un vendedor digital en tu WhatsApp. Contesta, da tus precios y le da seguimiento al cliente hasta que paga.</p>
+    <a class="bw" data-wa="portada" href="https://wa.me/526681305828?text=Hola%20Carlos%2C%20quiero%20el%20vendedor%20digital%20para%20mi%20negocio.%20Es%20de%3A%20" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#wa"/></svg>Quiero mi vendedor digital</a><a class="otro" href="#velo">Primero quiero verlo funcionar</a>
   </div>
   <div class="neg" id="neg">
     <div class="buz">
@@ -162,6 +199,20 @@ button{font:inherit;color:inherit;cursor:pointer;touch-action:manipulation}
       <p class="cta" id="cta" aria-live="polite">7 mensajes sin contestar</p>
       <ul id="lista"><li><i aria-hidden="true">L</i><b>Lucía P.</b><time>10:42 pm</time><p class="msj"><span class="n">¿Cuánto cuesta?</span><span class="s">Pide cita mañana 4:00</span></p><em>1</em><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#0d8a4f"/><path d="M6.5 12.5l3.7 3.7 7.3-8" fill="none" stroke="#fff" stroke-width="2.8"/></svg></li><li><i aria-hidden="true">Ó</i><b>Óscar V.</b><time>9:20 pm</time><p class="msj"><span class="n">Hola, ¿hay alguien?</span><span class="s">Mandó fotos, quiere precio</span></p><em>3</em><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#0d8a4f"/><path d="M6.5 12.5l3.7 3.7 7.3-8" fill="none" stroke="#fff" stroke-width="2.8"/></svg></li><li><i aria-hidden="true">M</i><b>Marisol F.</b><time>7:05 pm</time><p class="msj"><span class="n">¿Tienen lugar mañana?</span><span class="s">Pide mañana a las 9:00</span></p><em>2</em><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#0d8a4f"/><path d="M6.5 12.5l3.7 3.7 7.3-8" fill="none" stroke="#fff" stroke-width="2.8"/></svg></li><li><i aria-hidden="true">B</i><b>Beto A.</b><time>4:40 pm</time><p class="msj"><span class="n">Ya lo vi con otro, gracias</span><span class="s">Quiere que le llames</span></p><em>1</em><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#0d8a4f"/><path d="M6.5 12.5l3.7 3.7 7.3-8" fill="none" stroke="#fff" stroke-width="2.8"/></svg></li></ul>
     </div>
+  </div>
+</div></section>
+
+<section class="sec velo" id="velo"><div class="w">
+  <div><h2>Míralo vender</h2><p class="sub">Esto ves tú en tu tablero. El vendedor digital lleva la plática y te avisa cuando te toca.</p></div>
+  <div>
+    <div class="tab" id="tab">
+      <div class="sw" id="gv" role="group" aria-label="Elige un negocio"><button type="button" data-g="solar" aria-pressed="true">Paneles solares</button><button type="button" data-g="taller" aria-pressed="false">Taller</button></div>
+      <div class="emb"><ol id="et"><li class="on">Nuevo</li><li>Interesado</li><li>Por pagar</li><li>Vendido</li></ol><div class="mv" id="mv"><span class="tj" id="tj">Martín R.<small>Sin precio</small></span></div></div>
+      <div class="cv" id="cv" tabindex="0" role="log" aria-label="Conversación de ejemplo"><p>Buenas noches, ¿cuánto cuestan los paneles?<time>10:42 pm</time></p></div>
+      <dl class="fi"><div><dt>Quiere</dt><dd id="f0">Paneles solares</dd></div><div><dt>Precio</dt><dd id="f1">Sin precio</dd></div><div><dt>Sigue</dt><dd id="f2">Preguntarle cuánto gasta</dd></div></dl>
+      <button class="ac" id="ac" type="button">Ver cómo le vende</button>
+    </div>
+    <p class="ej">Ejemplo con datos inventados.</p>
   </div>
 </div></section>
 
@@ -175,12 +226,12 @@ button{font:inherit;color:inherit;cursor:pointer;touch-action:manipulation}
 </div></section>
 
 <section class="sec" id="servicios"><div class="w">
-  <h2>¿Qué necesitas?</h2>
-  <nav class="lis" aria-label="Servicios">
-    <a href="servicios.html#asistente"><b>Me escriben y no alcanzo a contestar</b><span>Asistente digital</span><svg viewBox="0 0 22 22" aria-hidden="true"><path d="M7 3l8 8-8 8" fill="none" stroke="#0d8a4f" stroke-width="3"/></svg></a>
-    <a href="servicios.html#anuncios"><b>Quiero que me escriban más</b><span>Asistente digital y anuncios</span><svg viewBox="0 0 22 22" aria-hidden="true"><path d="M7 3l8 8-8 8" fill="none" stroke="#0d8a4f" stroke-width="3"/></svg></a>
-    <a href="servicios.html#web"><b>Necesito una página web</b><span>Desde $500, un solo pago</span><svg viewBox="0 0 22 22" aria-hidden="true"><path d="M7 3l8 8-8 8" fill="none" stroke="#0d8a4f" stroke-width="3"/></svg></a>
+  <h2>Dos planes</h2>
+  <nav class="lis pla" aria-label="Planes">
+    <a href="servicios.html#anuncios"><b>Que te escriban</b><strong>$1,500</strong><span>Hacemos tus anuncios y los mensajes llegan a tu WhatsApp.</span></a>
+    <a href="servicios.html#asistente"><b>Que te compren</b><strong>$7,000</strong><span>Tus anuncios, el vendedor digital y tu tablero.</span></a>
   </nav>
+  <p class="nota">Precios al mes, con IVA incluido. La publicidad se la pagas directo a Meta.</p>
 </div></section>
 
 <span id="equipo"></span>
@@ -214,11 +265,12 @@ button{font:inherit;color:inherit;cursor:pointer;touch-action:manipulation}
 <script>
 {
 const $=i=>document.getElementById(i);
-/* Los mensajes del ejemplo. Enlace directo por giro para los anuncios: prolink365.com.mx/?giro=taller (seguros, limpieza, consultorio, salon).
-   Cada renglón: nombre, hora, lo que escribió, cuántos mensajes dejó y cómo te lo entrega el asistente. */
+/* Los mensajes del ejemplo. Enlace directo por giro para los anuncios: prolink365.com.mx/?giro=taller (solar, seguros, limpieza, consultorio, salon).
+   Cada renglón: nombre, hora, lo que escribió, cuántos mensajes dejó y cómo te lo entrega el vendedor digital. */
 const N='Hola, ¿hay alguien?';
 const G={
 general:{a:[['Lucía P.','10:42 pm','¿Cuánto cuesta?',1,'Pide cita mañana 4:00'],['Óscar V.','9:20 pm',N,3,'Mandó fotos, quiere precio'],['Marisol F.','7:05 pm','¿Tienen lugar mañana?',2,'Pide mañana a las 9:00'],['Beto A.','4:40 pm','Ya lo vi con otro, gracias',1,'Quiere que le llames']]},
+solar:{m:'vendo paneles solares',a:[['Martín R.','10:42 pm','¿Cuánto cuestan?',1,'Paga $2,400 de luz'],['Rosa E.','9:20 pm',N,3,'Mandó foto de su recibo'],['Andrés Q.','7:05 pm','¿Dan pagos?',2,'Quiere visita el jueves'],['Hugo B.','4:40 pm','Ya coticé con otro',1,'Son para su negocio']]},
 taller:{m:'tengo un taller de carrocería',a:[['Lucía P.','10:42 pm','¿Cuánto por un golpe?',1,'Mandó fotos, va mañana'],['Rubén M.','9:20 pm',N,3,'Versa 2020, valuación'],['Daniela R.','7:05 pm','¿Aceptan mi seguro?',2,'Trae póliza, va el jueves'],['Óscar V.','4:40 pm','Ya lo llevé a otro taller',1,'Pintura de cofre, el lunes']]},
 seguros:{m:'vendo seguros de auto',a:[['Karen L.','10:42 pm','¿Cuánto por mi Sentra?',1,'Sentra 2021, quiere amplio'],['Mario T.','9:20 pm',N,3,'Se le vence el viernes'],['Sofía G.','7:05 pm','¿Me cotizas hoy?',2,'Aveo 2018, pide llamada'],['Julio C.','4:40 pm','Ya contraté con otro',1,'Dos camionetas de trabajo']]},
 limpieza:{m:'tengo un negocio de limpieza a domicilio',a:[['Patricia N.','10:42 pm','¿Lavan colchones?',1,'Dos colchones, mañana'],['Beto A.','9:20 pm',N,3,'Mandó foto de su sala'],['Elsa D.','7:05 pm','¿Vienen a mi casa?',2,'Seis sillas, el jueves'],['Rosa E.','4:40 pm','Ya contraté a otros',1,'Sala completa, el sábado']]},
@@ -230,7 +282,7 @@ let giro='sin elegir',reloj=[],tocado=false;
 const pide=new URLSearchParams(location.search).get('giro');
 if(pide&&pide!=='general'&&Object.hasOwn(G,pide)){
   giro=pide;$('lista').innerHTML=lista(G[pide]);
-  document.querySelector('[data-wa=portada]').href='https://wa.me/526681305828?text='+encodeURIComponent(`Hola Carlos, ${G[pide].m} y quiero el asistente digital.`);
+  document.querySelector('[data-wa=portada]').href='https://wa.me/526681305828?text='+encodeURIComponent(`Hola Carlos, ${G[pide].m} y quiero el vendedor digital.`);
 }
 const quieto=matchMedia('(prefers-reduced-motion:reduce)').matches;
 function cambia(e){
@@ -244,10 +296,66 @@ function cambia(e){
 $('sw').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;tocado=true;cambia(b.dataset.e);if(window.gtag)gtag('event','compara_whatsapp',{estado:b.dataset.e,giro})});
 /* Una sola vez: primero se ve el problema y a los tres segundos cómo queda. */
 if(!quieto)new IntersectionObserver((es,o)=>{if(es[0].isIntersecting){o.disconnect();setTimeout(()=>{if(!tocado)cambia('con')},3000)}},{threshold:.5}).observe($('lista'));
+/* Tablero de ejemplo. Cada paso: quién (c cliente, v vendedor digital, d cambio de día), hora, texto, etapa, [quiere, precio, sigue] y archivo. */
+const M={
+solar:{n:'Martín R.',p:[
+['c','10:42 pm','Buenas noches, ¿cuánto cuestan los paneles?',0,['Paneles solares','Sin precio','Preguntarle cuánto gasta']],
+['v','10:42 pm','Buenas noches, Martín. ¿Cuánto paga de luz?'],
+['c','10:44 pm','Como $2,400 cada dos meses'],
+['v','10:44 pm','Con 6 paneles baja casi todo ese recibo. Ya instalados cuestan $52,000.',1,['6 paneles para su casa','$52,000','Esperar su respuesta']],
+['c','10:51 pm','Déjeme lo platico con mi esposa',1,[0,0,'Escribirle mañana a las 10:00']],
+['d','','Al día siguiente'],
+['v','10:00 am','Buenos días, Martín. ¿Qué decidieron? Se apartan con $5,000 y el jueves hay lugar para la visita.',2,[0,0,'Esperar el anticipo']],
+['c','10:26 am','Va, ya le transferí',2,[0,0,'Te toca confirmar el pago'],'Comprobante.pdf'],
+['v','10:31 am','Pago recibido, gracias. Lo visitamos el jueves a las 9:00.',3,[0,0,'Visita el jueves a las 9:00']]]},
+taller:{n:'Lucía P.',p:[
+['c','10:42 pm','Me pegaron por atrás, ¿cuánto sale?',0,['Arreglar un golpe','Sin precio','Pedirle fotos']],
+['v','10:42 pm','¿Qué carro es? Mándame dos fotos del golpe.'],
+['c','10:44 pm','Versa 2020, ahí van',0,0,'2 fotos'],
+['v','10:45 pm','Va desde $12,000. Al verlo te damos el precio final.',1,['Golpe del Versa 2020','$12,000','Esperar su respuesta']],
+['c','10:51 pm','Déjame lo pienso',1,[0,0,'Escribirle mañana a las 10:00']],
+['d','','Al día siguiente'],
+['v','10:00 am','Buenos días, Lucía. Tengo lugar el lunes a las 9:00. Se aparta con $2,000, ¿te lo guardo?',2,[0,0,'Esperar el anticipo']],
+['c','10:26 am','Sí, ya te transferí',2,[0,0,'Te toca confirmar el pago'],'Comprobante.pdf'],
+['v','10:31 am','Pago recibido, gracias. Te esperamos el lunes a las 9:00.',3,[0,0,'Recibir su carro el lunes']]]}
+};
+let ej='solar',paso=0,rv=0;
+const avisa=x=>{if(window.gtag)gtag('event','mira_demo',{paso:x,giro:ej})};
+function burbuja(q,h,t,ad){
+  const p=document.createElement('p');p.className={v:'o',d:'d',c:''}[q];p.textContent=t;
+  if(ad){const a=document.createElement('span');a.className='ad';a.textContent=ad;p.append(a)}
+  if(h){const r=document.createElement('time');r.textContent=h;p.append(r)}
+  $('cv').append(p);$('cv').scrollTop=9e4;return p;
+}
+function muestra(i){
+  const [q,h,t,e,f,ad]=M[ej].p[i];burbuja(q,h,t,ad);
+  if(f)f.forEach((x,k)=>{if(x)$('f'+k).textContent=x});
+  if(e!==undefined){$('mv').style.setProperty('--e',e);[...$('et').children].forEach((l,k)=>l.classList.toggle('on',k===e));
+    $('tj').innerHTML=M[ej].n+'<small>'+$('f1').textContent+'</small>';$('tj').classList.toggle('ya',e===3)}
+}
+function boton(t,c,no){const b=$('ac');b.textContent=t;b.className='ac '+c;b.disabled=no}
+function empieza(g){
+  clearTimeout(rv);ej=g;paso=0;$('cv').textContent='';$('f2').classList.remove('toca');muestra(0);boton('Ver cómo le vende','',false);
+  for(const b of $('gv').children)b.setAttribute('aria-pressed',b.dataset.g===g);
+}
+function sigue(){
+  const s=M[ej].p;paso++;
+  if(paso===s.length-1){boton('Confirmar el pago','toca',false);$('f2').classList.add('toca');return}
+  const v=s[paso][0]==='v',e=v?burbuja('v','','Escribiendo…'):null;if(e)e.classList.add('es');
+  rv=setTimeout(()=>{if(e)e.remove();muestra(paso);rv=setTimeout(sigue,500+s[paso][2].length*20)},v?800:500);
+}
+$('gv').addEventListener('click',e=>{const b=e.target.closest('button');if(b)empieza(b.dataset.g)});
+$('ac').addEventListener('click',()=>{
+  const u=M[ej].p.length-1;
+  if(paso===0){avisa('empieza');boton('Está contestando…','',true);sigue()}
+  else if(paso===u){avisa('confirma');$('f2').classList.remove('toca');muestra(u);paso=u+1;boton('Verlo otra vez','',false)}
+  else if(paso>u)empieza(ej);
+});
+if(giro==='taller')empieza('taller');
 $('anio').textContent=new Date().getFullYear();
 /* La barra de WhatsApp sale cuando ningún otro botón de WhatsApp está a la vista. */
 const vistos=new Set(),ojo=new IntersectionObserver(es=>{es.forEach(e=>vistos[e.isIntersecting?'add':'delete'](e.target));$('bar').classList.toggle('on',!vistos.size)});
-document.querySelectorAll('main [data-wa],h1').forEach(a=>ojo.observe(a));
+document.querySelectorAll('main [data-wa],h1,#tab,#cal').forEach(a=>ojo.observe(a));
 /* Medición: qué botón trae el mensaje. Google Analytics carga después de la página. */
 document.addEventListener('click',e=>{const a=e.target.closest('[data-wa]');if(a&&window.gtag)gtag('event','clic_whatsapp',{lugar:a.dataset.wa,giro})});
 }
