@@ -1,17 +1,6 @@
-// ProLink365: comportamiento compartido de las páginas internas (menú, año, botón fijo de WhatsApp y medición).
+// ProLink365: comportamiento compartido de las páginas internas (año, botón fijo de WhatsApp y medición).
 (function () {
-  var boton = document.querySelector('.pl-abre'), menu = document.querySelector('.pl-menu'), barra = document.querySelector('.pl-bar');
-  if (boton && menu) {
-    var abre = function (on) {
-      menu.classList.toggle('on', on);
-      boton.setAttribute('aria-expanded', on);
-      boton.textContent = on ? 'Cerrar' : 'Menú';
-    };
-    boton.addEventListener('click', function () { abre(!menu.classList.contains('on')); });
-    menu.addEventListener('click', function (e) { if (e.target.closest('a')) abre(false); });
-    addEventListener('keydown', function (e) { if (e.key === 'Escape') abre(false); });
-  }
-
+  var barra = document.querySelector('.pl-bar');
   document.querySelectorAll('[data-year]').forEach(function (el) { el.textContent = new Date().getFullYear(); });
 
   // El botón fijo se esconde mientras se ve la primera pantalla, otro botón de WhatsApp o la demo, para no taparlos.

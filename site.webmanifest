@@ -1,7 +1,7 @@
 {
-  "name": "ProLink365: te llenamos la agenda",
+  "name": "ProLink365: que no se te vaya ningún cliente",
   "short_name": "ProLink365",
-  "description": "Hacemos tus anuncios en Facebook e Instagram, contestamos los mensajes y te pasamos a quien sí quiere comprar.",
+  "description": "Contestamos el WhatsApp de tu negocio al momento y te traemos más mensajes con anuncios.",
   "lang": "es-MX",
   "icons": [
     { "src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any maskable" },

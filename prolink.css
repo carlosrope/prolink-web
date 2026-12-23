@@ -244,26 +244,20 @@ html { scroll-padding-top: 76px; -webkit-text-size-adjust: 100%; text-size-adjus
 body { font: 400 17px/1.5 'DM Sans', system-ui, sans-serif; overflow-x: clip; -webkit-tap-highlight-color: transparent; }
 button, a { touch-action: manipulation; }
 
-/* Menú */
+/* Encabezado */
 .pl-w { width: min(1120px, 100% - 40px); margin-inline: auto; }
 .pl-nav { position: sticky; top: 0; z-index: 100; background: var(--bg); border-bottom: 1px solid var(--border); }
 .pl-nav .pl-w { display: flex; align-items: center; justify-content: space-between; height: 62px; }
 .pl-logo { display: flex; align-items: center; gap: 9px; font: 600 1.18rem Orbitron, Sora, sans-serif; text-decoration: none; min-height: 44px; color: var(--ink); }
 .pl-logo svg { width: 24px; height: 29px; }
 .pl-logo b { font-weight: 600; color: var(--green); }
-.pl-nav button { border: 0; background: none; font: 600 1rem 'DM Sans', system-ui, sans-serif; color: var(--ink); min-height: 44px; padding: 0 0 0 16px; cursor: pointer; }
-.pl-menu { display: none; position: absolute; inset: 100% 0 auto; background: var(--bg); border-bottom: 1px solid var(--border); padding: 4px 20px 14px; }
-.pl-menu.on { display: block; }
-.pl-menu a { display: flex; align-items: center; min-height: 50px; text-decoration: none; font-weight: 500; font-size: 1.08rem; border-bottom: 1px solid var(--border); }
-.pl-menu a:last-child { border: 0; }
-@media (min-width: 860px) {
-  .pl-nav button { display: none; }
-  .pl-menu { display: flex; align-items: center; position: static; padding: 0; border: 0; gap: 28px; }
-  .pl-menu a { border: 0; min-height: 44px; font-size: 1rem; }
-  .pl-menu a:hover { color: var(--green); }
-  .pl-menu .pl-wa { background: var(--wa); color: var(--ink); font-weight: 700; padding: 0 16px; border-radius: 10px; }
-  .pl-menu .pl-wa:hover { color: var(--ink); }
-}
+.pl-ir { display: flex; align-items: center; gap: 28px; font-size: 1rem; font-weight: 600; }
+.pl-ir a { display: flex; align-items: center; min-height: 44px; text-decoration: none; white-space: nowrap; color: var(--ink); }
+.pl-ir a:hover { color: var(--green); }
+.pl-ir .pl-g { display: none; }
+.pl-ir .pl-wa, .pl-ir .pl-wa:hover { background: var(--wa); color: var(--ink); font-weight: 700; padding: 0 16px; border-radius: 10px; }
+@media (min-width: 860px) { .pl-ir .pl-g { display: flex; } }
+@media (max-width: 345px) { .pl-ir span { display: none; } }
 
 /* Letra y secciones */
 h1, h2, h3, h4, .step-num, .kpi b, .price-amount, .price-tag, .facts b, .agenda .min, .stat-num, details.faq summary { font-family: var(--tit); }
@@ -314,10 +308,12 @@ details.faq p { margin: 0; padding: 0 0 20px; font-size: 1rem; }
 .pl-pie { background: #121815; color: #c4cdc8; padding: 44px 0 calc(112px + env(safe-area-inset-bottom)); font-size: 1rem; position: relative; z-index: 1; }
 .pl-pie .pl-logo { color: #fff; --n: #00e87a; --c: #f0f5f2; }
 .pl-pie .pl-logo b { color: var(--accent); }
-.pl-pie .pl-co { display: grid; margin-top: 14px; }
-.pl-pie .pl-co a { display: flex; align-items: center; min-height: 46px; text-decoration: none; border-bottom: 1px solid #2a332f; overflow-wrap: anywhere; }
-.pl-pie p { margin-top: 22px; font-size: .92rem; color: #98a39d; }
-@media (min-width: 860px) { .pl-pie { padding-bottom: 50px; } .pl-pie .pl-co { grid-template-columns: repeat(3, 1fr); gap: 0 34px; } }
+.pl-pie .pl-co { display: grid; grid-template-columns: 1fr 1fr; gap: 0 20px; margin-top: 10px; }
+.pl-pie .pl-co a { display: flex; align-items: center; min-height: 46px; text-decoration: none; overflow-wrap: anywhere; }
+.pl-pie .pl-co a:hover { color: #fff; }
+.pl-pie .pl-co a:nth-child(-n+2) { grid-column: 1 / -1; }
+.pl-pie p { margin-top: 16px; font-size: .94rem; color: #98a39d; }
+@media (min-width: 860px) { .pl-pie { padding-bottom: 44px; } .pl-pie .pl-co { grid-template-columns: repeat(4, auto); justify-content: space-between; } .pl-pie .pl-co a:nth-child(-n+2) { grid-column: auto; } }
 
 /* Botón de WhatsApp fijo, solo en celular */
 .pl-bar { position: fixed; inset: auto 0 0; z-index: 90; padding: 10px 14px calc(10px + env(safe-area-inset-bottom)); background: var(--bg); border-top: 1px solid var(--border); transform: translateY(110%); visibility: hidden; transition: transform .22s, visibility .22s; }
