@@ -4,15 +4,15 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>ProLink365: un vendedor digital en tu WhatsApp</title>
-<meta name="description" content="Un vendedor digital contesta tu WhatsApp, da tus precios y le insiste a cada cliente hasta que paga. Préndelo y mira la diferencia.">
+<meta name="description" content="Ponemos un vendedor digital en tu WhatsApp. Atiende de día y de noche, da tus precios y acompaña a tu cliente hasta que paga.">
 <link rel="canonical" href="https://prolink365.com.mx/">
 <meta name="theme-color" content="#f6f5f0">
 <link rel="icon" href="favicon.ico" sizes="any">
 <link rel="icon" type="image/svg+xml" href="favicon.svg">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
 <link rel="manifest" href="site.webmanifest">
-<meta property="og:title" content="Se te van clientes por no contestar">
-<meta property="og:description" content="Un vendedor digital contesta tu WhatsApp, da tus precios y le insiste a cada cliente hasta que paga. Préndelo y mira la diferencia.">
+<meta property="og:title" content="Si tardas en contestar, compran en otro lado">
+<meta property="og:description" content="Ponemos un vendedor digital en tu WhatsApp. Atiende de día y de noche, da tus precios y acompaña a tu cliente hasta que paga.">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="es_MX">
 <meta property="og:url" content="https://prolink365.com.mx/">
@@ -24,8 +24,8 @@
 <meta name="twitter:image" content="https://prolink365.com.mx/og-image.png?v=3">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Sora:wght@700;800&family=DM+Sans:wght@400;600;700&family=Orbitron:wght@600&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
-<noscript><link href="https://fonts.googleapis.com/css2?family=Sora:wght@700;800&family=DM+Sans:wght@400;600;700&family=Orbitron:wght@600&display=swap" rel="stylesheet"></noscript>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@700;800&family=DM+Sans:wght@400;600;700&family=Orbitron:wght@600&family=Caveat:wght@600&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
+<noscript><link href="https://fonts.googleapis.com/css2?family=Sora:wght@700;800&family=DM+Sans:wght@400;600;700&family=Orbitron:wght@600&family=Caveat:wght@600&display=swap" rel="stylesheet"></noscript>
 <script type="application/ld+json">
 {"@context":"https://schema.org","@graph":[{"@type":"ProfessionalService","@id":"https://prolink365.com.mx/#negocio","name":"ProLink365","url":"https://prolink365.com.mx/","image":"https://prolink365.com.mx/og-image.png","logo":"https://prolink365.com.mx/apple-touch-icon.png","description":"Vendedor digital para el WhatsApp de tu negocio y anuncios en Facebook e Instagram que traen clientes.","telephone":"+526681305828","email":"carlosrope@prolink365.com.mx","address":{"@type":"PostalAddress","addressLocality":"Los Mochis","addressRegion":"Sinaloa","addressCountry":"MX"},"areaServed":"MX","sameAs":["https://www.instagram.com/prolink.365","https://www.facebook.com/ProLink365"]}]}
 </script>
@@ -109,45 +109,98 @@ button{font:inherit;color:inherit;cursor:pointer;touch-action:manipulation}
 .pla strong{font:800 clamp(1.3rem,5.8vw,1.85rem)/1.12 var(--tit);letter-spacing:-.04em;white-space:nowrap}
 .pla span{grid-column:1/-1}
 .nota{margin-top:16px;color:var(--gris)}
-/* Portada: la misma plática con el vendedor digital apagado y prendido. */
-.hero{padding:clamp(16px,5vw,64px) 0 clamp(26px,6vw,72px);background:var(--crema);transition:background .6s,color .6s}
-.hero h1{display:grid;font-size:clamp(2.3rem,11.6vw,5rem)}
-.hero h1 span{grid-area:1/1;transition:opacity .35s}
-.hero h1 .b,.hero.on h1 .a{opacity:0;visibility:hidden}
-.hero.on h1 .b{opacity:1;visibility:visible}
-.hero.on{background:var(--hondo);color:#fff}
-.apa{margin-top:16px;border:2px solid var(--tinta);border-radius:20px;overflow:hidden;background:var(--papel);color:var(--tinta)}
-.apa header{display:grid;grid-template-columns:38px minmax(0,1fr) auto;gap:11px;align-items:center;padding:9px 14px;font-weight:700}
-.apa i{width:38px;height:38px;border-radius:50%;display:grid;place-items:center;background:#dfe5e0;color:#3d4a43;font:700 1rem var(--tit)}
-.apa small{font-weight:400;font-size:.9rem;color:var(--gris)}
-.cv{height:234px;background:#efeae2;padding:12px;display:none;flex-direction:column;justify-content:flex-end;gap:7px;font-size:1.02rem}
-.hero:not(.on) .cv.no,.hero.on .cv.si{display:flex}
-.cv p{display:flow-root;max-width:88%;width:fit-content;background:#fff;border-radius:12px;padding:7px 12px;line-height:1.32;animation:sale .32s var(--t) both}
-.cv .o{background:#d9fdd3;align-self:flex-end}
-.cv time{float:right;margin:4px 0 0 10px;font-size:.82rem;color:#5b6a64}
-.cv .d{align-self:center;background:#dcd6ca;font-size:.88rem;font-weight:600;padding:3px 12px}
-.cv .ad{display:table;float:left;margin-top:4px;padding:4px 10px;background:#eef1ee;border-radius:7px;font-weight:600}
-@keyframes sale{from{opacity:0;transform:translateY(10px)}}
-.fin{display:none;padding:11px 14px;font:800 1.22rem/1.15 var(--tit);letter-spacing:-.035em;text-align:center;animation:sale .32s var(--t) both}
-.fin.no{background:var(--rojo);color:#fff}.fin.si{background:var(--neon)}
-.hero:not(.on) .fin.no,.hero.on .fin.si{display:block}
-.prende{display:flex;align-items:center;justify-content:space-between;gap:14px;width:100%;min-height:68px;padding:10px 14px 10px 16px;border:0;background:var(--papel);font-weight:700;font-size:1.1rem;line-height:1.2;text-align:left}
-.prende:focus-visible{outline-offset:-5px}
-.prende span:first-child::before{content:"Prende tu vendedor digital"}
-.hero.on .prende span:first-child::before{content:"Vendedor digital prendido"}
-.pal{position:relative;flex:none;width:76px;height:42px;border-radius:21px;background:#b9bdb6;transition:background .25s}
-.pal::after{content:"";position:absolute;left:4px;top:4px;width:34px;height:34px;border-radius:50%;background:#fff;box-shadow:0 1px 4px rgba(18,24,21,.4);transition:transform .28s cubic-bezier(.3,1.4,.5,1)}
-.hero:not(.on) .pal::after{animation:toca 1.5s 4s 2 ease-in-out}
-@keyframes toca{40%{transform:translateX(11px)}}
-.hero.on .pal{background:var(--verde)}.hero.on .pal::after{transform:translateX(34px)}
-.hero .bw{margin-top:14px}
-.cv .ad+time{margin-top:12px}
-@media(max-width:345px){.cv{font-size:.94rem;height:254px}.prende{font-size:1rem}.fin{font-size:1.02rem}}
-@media(min-width:860px){
-.hero .w{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,430px);grid-template-rows:1fr auto auto 1fr;column-gap:80px}
-.hero h1{grid-area:2/1}.hero .bw{grid-area:3/1;justify-self:start;margin-top:30px}.apa{grid-area:1/2/5/3;margin:0}.cv{height:250px}}
+/* Teléfono con la interfaz de WhatsApp. Usa la letra del propio celular, igual que la app. */
+.tel,.esc,.fil{--in:#fff;--out:#d9fdd3}
+.tel{background:#fff;color:#0b141a;border:2px solid var(--tinta);border-radius:26px;overflow:hidden;font:400 16px/1.32 system-ui,-apple-system,Roboto,"Segoe UI",sans-serif;text-align:left;letter-spacing:0}
+.est{display:flex;justify-content:space-between;align-items:center;height:26px;padding:4px 18px 0;font-size:14px;font-weight:600}
+.est svg{width:52px;height:13px}
+.cab{display:grid;grid-template-columns:20px 38px minmax(0,1fr) auto;gap:8px;align-items:center;height:54px;padding:0 12px 0 8px}
+.cab>svg{width:22px;height:22px}
+.cab i,.fila i{display:grid;place-items:center;border-radius:50%;background:var(--av,#dfe5e7);color:#fff;font:600 17px/1 system-ui,sans-serif;font-style:normal}
+.cab i{width:38px;height:38px}
+.cab b{display:block;font-size:17px;font-weight:600;line-height:1.15;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.cab small{display:block;font-size:13px;line-height:1.2;color:#5b6871}
+.cab .ic{display:flex;gap:16px}.cab .ic svg{width:21px;height:21px}
+.hilo{position:relative;height:var(--alto,270px);display:flex;flex-direction:column;justify-content:flex-end;overflow:hidden;background:#f5f1eb url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='150' height='150' fill='none' stroke='%23e2d9cc' stroke-width='1.5' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M14 18h18a4 4 0 0 1 4 4v9a4 4 0 0 1-4 4H22l-7 6v-6a4 4 0 0 1-4-4v-9a4 4 0 0 1 3-4zM66 14l4 8 9 1-7 6 2 9-8-4-8 4 2-9-7-6 9-1zM112 20a11 11 0 1 0 0 22 11 11 0 0 0 0-22zm-4 9v1m8-1v1m-9 4q5 5 10 0M20 74h22v16H20zm0 0 11 9 11-9M72 66q-8 0-8 8 0 10 13 17 13-7 13-17 0-8-8-8-4 0-5 4-1-4-5-4zM114 72h20v14h-20zm5 0v-5h10v5M24 116a9 9 0 1 0 .1 0zm0 4v5l4 2M66 122h22M66 129h16M66 136h22M120 112v18a5 5 0 1 1-4-5v-10l14-3v14'/%3E%3C/svg%3E")}
+.hilo>div{display:flex;flex-direction:column;padding:8px 14px 10px;gap:3px}
+.m{position:relative;display:flow-root;width:fit-content;max-width:84%;margin-top:0;padding:6px 9px 7px;border-radius:12px;background:var(--in);box-shadow:0 1px .5px rgba(11,20,26,.13);transform-origin:0 100%}
+.m.out{align-self:flex-end;background:var(--out);transform-origin:100% 100%}
+.m.col{margin-top:7px;border-top-left-radius:0}.m.out.col{border-top-left-radius:12px;border-top-right-radius:0}
+.m.col::before{content:"";position:absolute;top:0;left:-8px;width:9px;height:12px;background:inherit;clip-path:path("M9 0H1.5Q-.5 0 1 2L9 11z")}
+.m.out.col::before{left:auto;right:-8px;clip-path:path("M0 0H7.5Q9.5 0 8 2L0 11z")}
+.m time{float:right;display:flex;align-items:center;gap:3px;margin:7px 0 -3px 10px;font-size:11.5px;line-height:15px;color:#5f6c73;white-space:nowrap}
+.m time svg{width:16px;height:11px;color:#8696a0}.m time.vis svg{color:#0a8fe0}
+.dia{align-self:center;margin:8px 0 4px;padding:5px 12px;border-radius:9px;background:#fff;color:#4b5860;font-size:13px;font-weight:500;box-shadow:0 1px .5px rgba(11,20,26,.13)}
+/* Archivo PDF como lo muestra WhatsApp: vista previa, nombre, páginas, peso y tipo. */
+.m.pdf{width:min(258px,88%);max-width:none;padding:4px 4px 5px}
+.pv{display:block;position:relative;height:var(--pv,86px);overflow:hidden;border-radius:9px 9px 0 0;background:#fff;border:1px solid rgba(11,20,26,.09);border-bottom:0}
+.hoja{display:block;padding:11px 14px;font-size:10px;line-height:1.35;color:#4b5860}
+.hoja b{display:block;font-size:20px;line-height:1.15;color:#0b141a;letter-spacing:-.02em}
+.hoja .ok{display:flex;align-items:center;gap:5px;margin-bottom:4px;font-size:11px;font-weight:600;color:#12744a}
+.hoja .ok::before{content:"";width:13px;height:13px;border-radius:50%;background:#12a05f url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 13 13' fill='none' stroke='%23fff' stroke-width='1.7'%3E%3Cpath d='M3.4 6.8l2.1 2.1 4-4.4'/%3E%3C/svg%3E")}
+.hoja span{display:flex;justify-content:space-between;gap:10px;margin-top:4px;padding-top:4px;border-top:1px solid #eceeef}
+.ar{display:grid;grid-template-columns:27px minmax(0,1fr);gap:9px;align-items:center;padding:8px 10px;border-radius:0 0 9px 9px;background:rgba(11,20,26,.055)}
+.ar svg{width:27px;height:33px}
+.ar b{display:block;font-size:15px;font-weight:500;line-height:1.25;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.ar small{display:block;overflow:hidden;font-size:12px;line-height:1.3;color:#5b6871;white-space:nowrap}
+.m.pdf time{margin:4px 5px -1px}
+.m.lis1{padding:4px}
+.m.lis1 time{position:absolute;right:11px;bottom:9px;margin:0;color:#4b5860}
+.papel{display:block;padding:9px 16px 22px 13px;border-radius:9px;background:#fbf6e6;color:#1d2a6b;font:600 18px/1.16 Caveat,"Segoe Print","Bradley Hand",cursive;white-space:nowrap}
+.ent{display:grid;grid-template-columns:minmax(0,1fr) 42px;gap:7px;align-items:center;padding:7px 8px;background:#f5f1eb}
+.ent span{display:flex;align-items:center;gap:10px;height:42px;padding:0 13px;border-radius:21px;background:#fff;color:#6b777e;font-size:16px}
+.ent span svg{width:22px;height:22px;color:#5b6871}.ent span svg:nth-of-type(2){margin-left:auto}
+.ent>svg{width:42px;height:42px;padding:10px;border-radius:50%;background:#1daa61;color:#fff}
+.gira svg{animation:late 1s infinite alternate}
+/* Final de la plática */
+.fin{display:grid;align-content:center;min-height:50px;padding:9px 14px;font:800 1.24rem/1.12 var(--tit);letter-spacing:-.035em;text-align:center}
+.fin.mal{background:var(--rojo);color:#fff}.fin.bien{background:var(--neon);color:var(--tinta)}
+@media(max-width:345px){.tel{font-size:15px}.cab .ic{gap:12px}.m.pdf{width:92%}.fin{font-size:1.08rem}}
+/* Portada partida: la misma pregunta, a la misma hora, en dos chats. */
+.hero{position:relative;padding-bottom:16px;background:linear-gradient(90deg,#dedace 50%,var(--hondo) 50%)}
+.hero::before{content:"";position:absolute;inset:0;background:#0a1512;opacity:0;transition:opacity 1.1s}
+.hero.noche::before{opacity:.34}
+.mit{position:relative;display:grid;grid-template-columns:1fr 1fr}
+.hero h1{display:contents}
+.hero h1 span{padding:18px 8px 0 16px;font:800 clamp(1.32rem,6.35vw,3.1rem)/1.04 var(--tit);letter-spacing:-.05em;text-wrap:balance}
+.hero h1 .p2{padding:18px 12px 0 13px;color:#fff}
+.reloj{grid-column:1/-1;justify-self:center;display:grid;grid-template-columns:24px auto;align-items:center;gap:0 9px;min-width:188px;margin:16px 0 10px;padding:8px 18px 9px 14px;border-radius:20px;background:var(--tinta);color:#fff}
+.reloj svg{grid-row:1/3;width:24px;height:24px;color:var(--neon)}
+.reloj b{font:800 1.42rem/1.1 var(--tit);letter-spacing:-.035em;font-variant-numeric:tabular-nums}
+.reloj small{font-size:.92rem;line-height:1.2;color:#c9d3cd}
+.la{display:flex;flex-direction:column;padding:0 9px 0 14px}.la+.la{padding:0 14px 0 9px;color:#fff}
+.la h2{margin:0 0 8px;font:700 1.06rem/1.2 "DM Sans",sans-serif;letter-spacing:0;white-space:nowrap}
+.la .tel{position:relative;--alto:clamp(228px,100svh - 424px,372px);--pv:84px;border-radius:18px;font-size:15px}
+.la .hilo>div{padding:8px 6px 9px}.la .m{max-width:94%;padding:6px 8px 7px}.la .m::before{display:none}.la .m.col{border-radius:12px}
+.la .m time{font-size:11px;margin-left:6px}
+.la .m.pdf{width:100%;padding:3px 3px 5px}.la .hoja{padding:9px}.la .hoja b{font-size:17px}
+.la .ar{grid-template-columns:22px minmax(0,1fr);gap:5px;padding:7px 5px}.la .ar svg{width:22px;height:27px}.la .ar b{font-size:11.9px;letter-spacing:-.03em}.la .ar small{font-size:10px;letter-spacing:-.03em}
+.la .cab{grid-template-columns:32px minmax(0,1fr);height:48px;padding:0 10px}.la .cab>svg,.la .cab .ic{display:none}.la .cab i{width:32px;height:32px;font-size:15px}.la .cab b{font-size:16px}
+.va{display:grid;place-items:center;height:56px;padding:4px 8px;background:#fff;color:#55625b;font:700 1rem/1.15 "DM Sans",sans-serif;text-align:center;text-wrap:balance;transition:background .35s,color .35s}
+.va.ok{background:#d7f7e3;color:#0a5c36}
+.va.mal,.va.bien{font:800 1.06rem/1.1 var(--tit);letter-spacing:-.035em}
+.va.mal{background:var(--rojo);color:#fff}.va.bien{background:var(--neon);color:var(--tinta)}
+.baja{background:var(--tinta);color:#fff;padding:24px 0 28px}
+.baja p{font-size:clamp(1.16rem,5.1vw,1.42rem);line-height:1.36;max-width:29em}
+.baja .bw{margin-top:18px;padding-inline:14px;font-size:clamp(.98rem,4.5vw,1.1rem)}
+@media(max-width:345px){.reloj{margin:12px 0 8px}.la h2{font-size:.95rem}.la .ar{grid-template-columns:17px minmax(0,1fr);gap:4px;padding-inline:4px}.la .ar svg{width:17px;height:21px}.la .ar b{font-size:10.6px}.la .ar small{font-size:9px}.va{font-size:.92rem}.va.mal,.va.bien{font-size:.94rem}}
+@media(min-width:860px){.mit{width:min(1120px,100% - 40px);margin-inline:auto}.hero{padding-bottom:40px}.hero h1 span{padding:46px 56px 0 0}.hero h1 .p2{padding:46px 0 0 56px}
+.reloj{min-width:236px;margin:28px 0 -34px;z-index:2}.reloj b{font-size:1.9rem}.la{padding:0 56px 0 0}.la+.la{padding:0 0 0 56px}.la+.la h2{text-align:right}.la h2{font-size:1.2rem}.la .tel{--alto:330px;font-size:16px}.la .m.pdf{width:240px}
+.baja{padding:38px 0}.baja .w{display:flex;align-items:center;justify-content:space-between;gap:50px}.baja .bw{margin:0;flex:none}}
 
-/* Dos problemas, dos caminos */
+/* Ejemplos por negocio */
+.car{display:flex;gap:14px;margin-top:20px;padding:0 20px 6px;overflow-x:auto;scroll-snap-type:x mandatory;scroll-padding-inline:20px;scrollbar-width:none}
+.car::-webkit-scrollbar{display:none}
+.car>a{flex:0 0 min(82%,330px);display:flex;flex-direction:column;scroll-snap-align:start;border-radius:20px;overflow:hidden;background:var(--papel);border:2px solid var(--tinta);text-decoration:none}
+.pt{padding:15px 16px 18px}.pt h3{font-size:clamp(1.4rem,6.2vw,1.7rem);letter-spacing:-.04em;line-height:1.08}.pt p{margin-top:6px;font-size:1.08rem;line-height:1.3}
+.esc{--alto:252px;--pv:84px;display:block;margin-top:auto;background:#fff;color:#0b141a;font:400 15.5px/1.32 system-ui,-apple-system,Roboto,"Segoe UI",sans-serif}
+.esc .cab{height:50px}.esc .ic{display:none!important}
+.esc.anu img{width:100%;height:auto;aspect-ratio:1;object-fit:cover}
+.car+.w .nota{margin-top:16px;font-size:.95rem}
+@media(min-width:860px){.car{width:min(1120px,100% - 40px);margin-inline:auto;padding:0;display:grid;grid-template-columns:repeat(4,1fr)}}
+
+/* Dos problemas, dos planes */
+.dos{padding-top:0}
 .par{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:22px}
 .par a{display:flex;flex-direction:column;border-radius:18px;overflow:hidden;text-decoration:none;background:var(--papel);border:2px solid var(--tinta)}
 .par a+a{background:var(--hondo);color:#fff}
@@ -162,77 +215,69 @@ button{font:inherit;color:inherit;cursor:pointer;touch-action:manipulation}
 .par strong{padding:12px 13px 15px;font:800 clamp(1.5rem,7vw,2.3rem)/1 var(--tit);letter-spacing:-.05em}
 .par strong small{display:block;margin-top:4px;font:600 .98rem "DM Sans",sans-serif;letter-spacing:0}
 .par a+a em{color:#cfe8da}
-@media(hover:hover){.par a:hover b{text-decoration:underline;text-decoration-thickness:3px;text-underline-offset:5px}}
+@media(hover:hover){.par a:hover b,.car a:hover h3{text-decoration:underline;text-decoration-thickness:3px;text-underline-offset:5px}}
 @media(min-width:860px){.dos .w{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,640px);gap:80px;align-items:center}.par{margin:0;gap:18px}.bz,.par b,.par em,.par strong{padding-inline:22px}.bz{padding-block:26px}}
-
-/* 178 mensajes, 19 clientes */
-.anun{background:var(--verde);color:#fff;padding-block:clamp(44px,8vw,96px)}
-.anun svg{width:100%;height:auto}
-.anun h2{margin-top:20px}
-.anun small{display:block;margin-top:14px;font-size:.96rem;max-width:36em}
-.ver .luz{animation:luz 1.5s steps(19) both}
-@keyframes luz{from{clip-path:inset(0 100% 0 0)}}
-@media(min-width:860px){.anun .w{display:grid;grid-template-columns:1fr 1fr;gap:80px;align-items:center}.anun h2{margin:0}}
-
-/* Con quién hablas */
-.yo .w{display:grid;grid-template-columns:104px minmax(0,1fr);gap:6px 18px;align-items:center}
-.yo .foto{aspect-ratio:1;border-radius:18px}
-.yo h2{font-size:clamp(1.6rem,7.2vw,2.6rem)}
-.yo .sub{grid-column:1/-1;margin-top:10px}
-.yo .bw{grid-column:1/-1;margin-top:14px}
-@media(min-width:860px){.yo .w{grid-template-columns:220px minmax(0,1fr);column-gap:50px}.yo .foto{grid-row:1/4}.yo .sub,.yo .bw{grid-column:2}.yo .bw{justify-self:start}}
 </style>
 </head>
 <body>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="wa" viewBox="0 0 24 24"><path fill="currentColor" d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></symbol>
 <symbol id="lg" viewBox="12 9 38 46"><path d="M19 48V16l23 6-12 12" fill="none" stroke="var(--n,#0d8a4f)" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round" opacity=".55"/><g fill="var(--n,#0d8a4f)"><circle cx="19" cy="48" r="5.5"/><circle cx="19" cy="16" r="5.5"/><circle cx="30" cy="34" r="5.5"/></g><circle cx="42" cy="22" r="6.5" fill="var(--c,#121815)"/></symbol></svg>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+<symbol id="w-est" viewBox="0 0 52 13" fill="currentColor"><path d="M0 9h2.6v4H0zM4 6.500h2.600v6.500H4zM8 3.500h2.600v9.500H8zM12 .5h2.600v12.500H12z"/><path d="M19 4.700a8 8 0 0 1 12 0L25 12.500z"/><path d="M36 2h11.500a2 2 0 0 1 2 2v6a2 2 0 0 1-2 2H36a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2zM50.300 5.500h1v3h-1z"/></symbol>
+<symbol id="w-atras" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.200" stroke-linecap="round" stroke-linejoin="round"><path d="M20 12H5M11 5.500 4.500 12l6.500 6.500"/></symbol>
+<symbol id="w-video" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.900" stroke-linejoin="round"><rect x="2.500" y="6" width="13" height="12" rx="3"/><path d="m15.500 10.800 5.500-3.300v9l-5.500-3.300z"/></symbol>
+<symbol id="w-tel" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.900" stroke-linejoin="round"><path d="M4 4.500h4.200l1.800 4.700-2.400 1.900a13 13 0 0 0 5.300 5.300l1.900-2.400 4.700 1.800V20a1.500 1.500 0 0 1-1.500 1.500C10 21.500 2.500 14 2.500 6A1.500 1.500 0 0 1 4 4.500z"/></symbol>
+<symbol id="w-mas" viewBox="0 0 24 24" fill="currentColor"><circle cx="12" cy="5" r="2"/><circle cx="12" cy="12" r="2"/><circle cx="12" cy="19" r="2"/></symbol>
+<symbol id="w-cara" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.900" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M8.500 9.500v.6M15.500 9.500v.6M8 14.200q4 3.800 8 0"/></symbol>
+<symbol id="w-clip" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.900" stroke-linecap="round" stroke-linejoin="round"><path d="m8.500 12.500 6-6a3 3 0 0 1 4.300 4.300l-7.600 7.500a5 5 0 0 1-7-7l7.300-7.300"/></symbol>
+<symbol id="w-cam" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.900" stroke-linejoin="round"><path d="M4 7.500h3.500L9 5h6l1.500 2.500H20A1.500 1.500 0 0 1 21.500 9v9a1.500 1.500 0 0 1-1.500 1.500H4A1.500 1.500 0 0 1 2.500 18V9A1.500 1.500 0 0 1 4 7.500z"/><circle cx="12" cy="13" r="3.600"/></symbol>
+<symbol id="w-mic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="9" y="3" width="6" height="11" rx="3" fill="currentColor"/><path d="M5.500 11.500a6.500 6.500 0 0 0 13 0M12 18v3"/></symbol>
+<symbol id="w-vis" viewBox="0 0 16 11" fill="none" stroke="currentColor" stroke-width="1.500" stroke-linecap="round" stroke-linejoin="round"><path d="m1 6 2.800 3L10 1.700M7.200 8.300l.8.700L14.500 1.700"/></symbol>
+<symbol id="w-pdf" viewBox="0 0 27 33"><path d="M3 0h15l9 9v21a3 3 0 0 1-3 3H3a3 3 0 0 1-3-3V3a3 3 0 0 1 3-3z" fill="#e5414f"/><path d="M18 0l9 9h-7a2 2 0 0 1-2-2z" fill="#f7b5bb"/><text x="13.500" y="23.500" text-anchor="middle" font-family="Arial,sans-serif" font-size="9.500" font-weight="700" fill="#fff">PDF</text></symbol>
+<symbol id="w-doc" viewBox="0 0 14 16" fill="currentColor"><path d="M2 0h6.500L13 4.500V14a2 2 0 0 1-2 2H2a2 2 0 0 1-2-2V2a2 2 0 0 1 2-2zm1.500 7v1.400h6V7zm0 3.200v1.400h6v-1.400z"/></symbol>
+<symbol id="w-luna" viewBox="0 0 24 24" fill="currentColor"><path d="M20.500 14.300A9 9 0 0 1 9.700 3.500a9 9 0 1 0 10.800 10.800z"/></symbol>
+<symbol id="w-sol" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.300" stroke-linecap="round"><circle cx="12" cy="12" r="4.300" fill="currentColor"/><path d="M12 2.300v2M12 19.700v2M2.300 12h2M19.700 12h2M5.100 5.100l1.400 1.400M17.500 17.500l1.400 1.400M5.100 18.900l1.400-1.400M17.500 6.500l1.400-1.400"/></symbol>
+<symbol id="w-lupa" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.100" stroke-linecap="round"><circle cx="10.500" cy="10.500" r="6.500"/><path d="m15.500 15.500 5 5"/></symbol>
+</svg>
 <a class="salto" href="#contenido">Ir al contenido</a>
 <header class="nav"><div class="w">
   <a class="logo" href="#inicio" aria-label="ProLink365, inicio"><svg aria-hidden="true"><use href="#lg"/></svg><span>ProLink<b>365</b></span></a>
-  <nav class="ir" aria-label="Principal"><a href="servicios.html">Planes</a><a class="g" href="demos.html">Demos</a><a class="g nwa" data-wa="menu" href="https://wa.me/526681305828?text=Hola%20Carlos%2C%20quiero%20platicarte%20de%20mi%20negocio.%20Es%20de%3A%20" target="_blank" rel="noopener">WhatsApp</a></nav>
+  <nav class="ir" aria-label="Principal"><a href="servicios.html">Planes</a><a class="g" href="demos.html">Demos</a><a class="g nwa" data-wa="menu" href="https://wa.me/526681305828?text=Hola%2C%20quiero%20platicarte%20de%20mi%20negocio.%20Es%20de%3A%20" target="_blank" rel="noopener">WhatsApp</a></nav>
 </div></header>
 <main id="contenido">
-<section class="hero" id="inicio"><div class="w">
-  <h1><span class="a">Se te van clientes por no contestar</span><span class="b">Contesta por ti, hasta que paguen</span></h1>
-  <div class="apa" id="tab">
-    <div id="lista"><header><i aria-hidden="true">M</i>Martín R.<small>Ejemplo</small></header><div class="cv no"><p class="" style="animation-delay:0.2s">¿Cuánto cuesta?<time>10:42 pm</time></p><p class="" style="animation-delay:1.2s">¿Hola?<time>10:58 pm</time></p><p class="d" style="animation-delay:2.1s">Al día siguiente</p><p class="" style="animation-delay:2.8s">Ya compré en otro lado<time>9:05 am</time></p></div><p class="fin no" style="animation-delay:3.6s">Perdiste la venta</p><div class="cv si"><p class="" style="animation-delay:0s">¿Cuánto cuesta?<time>10:42 pm</time></p><p class="o" style="animation-delay:0.7s">$1,200. ¿Te aparto mañana a las 4:00?<time>10:42 pm</time></p><p class="" style="animation-delay:1.9s">Sí, ya transferí<br><span class="ad">Comprobante.pdf</span><time>10:44 pm</time></p></div><p class="fin si" style="animation-delay:2.8s">Mandó su pago. Tú lo revisas.</p></div>
-    <button class="prende" id="prende" type="button" role="switch" aria-checked="false" aria-label="Vendedor digital"><span></span><span class="pal"></span></button>
-  </div>
-  <a class="bw" data-wa="portada" href="https://wa.me/526681305828?text=Hola%20Carlos%2C%20quiero%20el%20vendedor%20digital%20para%20mi%20negocio.%20Es%20de%3A%20" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#wa"/></svg>Quiero mi vendedor digital</a>
+<section class="hero" id="inicio"><div class="mit" id="tab">
+  <h1><span class="p1">Si tardas en contestar, compran en otro lado.</span> <span class="p2">Te ayudamos a contestar y cerrar la venta.</span></h1>
+  <p class="reloj" id="rel" aria-hidden="true"><svg><use href="#w-luna"/></svg><b>10:42 p.m.</b><small>Ya cerraste</small></p>
+  <div class="la"><h2>Por tu cuenta</h2><div class="tel"><div class="qn"><div class="cab"><svg aria-hidden="true"><use href="#w-atras"/></svg><i style="--av:#3f7fb5" aria-hidden="true">M</i><span><b>Martín</b><small>en línea</small></span><span class="ic"><svg aria-hidden="true"><use href="#w-video"/></svg><svg aria-hidden="true"><use href="#w-tel"/></svg><svg aria-hidden="true"><use href="#w-mas"/></svg></span></div></div><div class="hilo"><div id="a"><div class="m in col">¿Cuánto cuesta la sala gris?<time>10:42 p.m.</time></div><div class="m in">¿Hola?<time>10:58 p.m.</time></div><span class="dia">Hoy</span><div class="m out col">$12,900<time class="vis">9:05 a.m.<svg aria-hidden="true"><use href="#w-vis"/></svg></time></div><div class="m in col">Ya la compré en otro lado<time>9:06 a.m.</time></div></div></div><p class="va mal" id="va">Compró en otro lado</p></div></div>
+  <div class="la"><h2>Con nuestra ayuda</h2><div class="tel"><div class="qn"><div class="cab"><svg aria-hidden="true"><use href="#w-atras"/></svg><i style="--av:#3f7fb5" aria-hidden="true">M</i><span><b>Martín</b><small>en línea</small></span><span class="ic"><svg aria-hidden="true"><use href="#w-video"/></svg><svg aria-hidden="true"><use href="#w-tel"/></svg><svg aria-hidden="true"><use href="#w-mas"/></svg></span></div></div><div class="hilo"><div id="b"><div class="m in col">¿Cuánto cuesta la sala gris?<time>10:42 p.m.</time></div><div class="m out col">$12,900. La apartas con $2,000.<time class="vis">10:42 p.m.<svg aria-hidden="true"><use href="#w-vis"/></svg></time></div><div class="m in col">Sí, ¿a qué cuenta?<time>10:44 p.m.</time></div><div class="m out col">Te la paso<time class="vis">10:44 p.m.<svg aria-hidden="true"><use href="#w-vis"/></svg></time></div><div class="m in pdf col"><span class="pv"><span class="hoja"><span class="ok" style="border:0;padding:0;margin:0 0 4px;justify-content:flex-start">Transferencia exitosa</span><b>$2,000</b><span><u style="text-decoration:none">Concepto</u><u style="text-decoration:none">Sala gris</u></span></span></span><span class="ar"><svg aria-hidden="true"><use href="#w-pdf"/></svg><span><b>Comprobante.pdf</b><small>1 página • 84 kB • PDF</small></span></span><time>10:47 p.m.</time></div></div></div><p class="va bien" id="vb">Ya mandó su pago</p></div></div>
+</div></section>
+<section class="baja" id="contacto"><div class="w">
+  <p>Ponemos un vendedor digital en tu WhatsApp. Atiende de día y de noche, da tus precios y acompaña a tu cliente hasta que paga.</p>
+  <a class="bw" data-wa="portada" href="https://wa.me/526681305828?text=Hola%2C%20quiero%20el%20vendedor%20digital%20para%20mi%20negocio.%20Es%20de%3A%20" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#wa"/></svg>Quiero dejar de perder ventas</a>
 </div></section>
 
 <span id="velo"></span>
+<section class="sec eje" id="caso"><div class="w"><h2>Míralo en un negocio como el tuyo</h2></div>
+  <div class="car"><a href="servicios.html#anuncios" data-ej="fly_clean"><div class="pt"><h3>Limpieza de salas</h3><p>178 personas escribieron y 19 compraron.</p></div><div class="esc anu"><img src="anuncio-flyclean.webp" width="720" height="720" loading="lazy" decoding="async" alt="Anuncio de Fly Clean LM: una sala antes y después de la limpieza a vapor"></div></a>
+  <a href="demo-cotizador.html" data-ej="materiales"><div class="pt"><h3>Materiales</h3><p>Le mandan foto de la lista y devuelve la cotización.</p></div><div class="esc" aria-hidden="true"><div class="cab"><svg aria-hidden="true"><use href="#w-atras"/></svg><i style="--av:#9a4b2c" aria-hidden="true">O</i><span><b>Obra Jiquilpan</b><small>en línea</small></span><span class="ic"><svg aria-hidden="true"><use href="#w-video"/></svg><svg aria-hidden="true"><use href="#w-tel"/></svg><svg aria-hidden="true"><use href="#w-mas"/></svg></span></div><div class="hilo"><div><div class="m in lis1 col"><span class="papel">20 varillas 3/8<br>15 bultos cemento<br>4 PTR 2x2<br>1 rollo alambre<br>50 block 15</span><time>8:28 a.m.</time></div><div class="m out pdf col"><span class="pv"><span class="hoja"><b style="font-size:13px;margin-bottom:3px">Cotización</b><span><u style="text-decoration:none">5 productos</u><u style="text-decoration:none">$12,218.00</u></span><span><u style="text-decoration:none">IVA</u><u style="text-decoration:none">$1,954.88</u></span><span><u style="text-decoration:none">Total</u><u style="text-decoration:none">$14,172.88</u></span></span></span><span class="ar"><svg aria-hidden="true"><use href="#w-pdf"/></svg><span><b>Cotización.pdf</b><small>1 página • 61 kB • PDF</small></span></span><time class="vis">8:29 a.m.<svg aria-hidden="true"><use href="#w-vis"/></svg></time></div></div></div></div></a>
+  <a href="demo-reservas.html" data-ej="restaurante"><div class="pt"><h3>Restaurante</h3><p>Ofrece otro horario y aparta la mesa.</p></div><div class="esc" aria-hidden="true"><div class="cab"><svg aria-hidden="true"><use href="#w-atras"/></svg><i style="--av:#7b3f63" aria-hidden="true">L</i><span><b>Laura V.</b><small>en línea</small></span><span class="ic"><svg aria-hidden="true"><use href="#w-video"/></svg><svg aria-hidden="true"><use href="#w-tel"/></svg><svg aria-hidden="true"><use href="#w-mas"/></svg></span></div><div class="hilo"><div><div class="m in col">¿Mesa para 4 el sábado a las 9?<time>6:12 p.m.</time></div><div class="m out col">A las 9 está lleno. ¿Te queda bien 8:30 en terraza?<time class="vis">6:12 p.m.<svg aria-hidden="true"><use href="#w-vis"/></svg></time></div><div class="m in col">Sí, 8:30<time>6:13 p.m.</time></div><div class="m out col">Listo, mesa apartada.<time class="vis">6:13 p.m.<svg aria-hidden="true"><use href="#w-vis"/></svg></time></div></div></div></div></a>
+  <a href="demo-inmobiliaria.html" data-ej="casas"><div class="pt"><h3>Venta de casas</h3><p>Pregunta cómo van a pagar y agenda la visita.</p></div><div class="esc" aria-hidden="true"><div class="cab"><svg aria-hidden="true"><use href="#w-atras"/></svg><i style="--av:#34566e" aria-hidden="true">M</i><span><b>Mariana R.</b><small>en línea</small></span><span class="ic"><svg aria-hidden="true"><use href="#w-video"/></svg><svg aria-hidden="true"><use href="#w-tel"/></svg><svg aria-hidden="true"><use href="#w-mas"/></svg></span></div><div class="hilo"><div><div class="m in col">Busco casa de 3 recámaras<time>9:40 p.m.</time></div><div class="m out col">Tengo una de $2,150,000 al poniente. ¿Con crédito o de contado?<time class="vis">9:40 p.m.<svg aria-hidden="true"><use href="#w-vis"/></svg></time></div><div class="m in col">Infonavit<time>9:41 p.m.</time></div><div class="m out col">Va. ¿La vemos el sábado a las 11?<time class="vis">9:41 p.m.<svg aria-hidden="true"><use href="#w-vis"/></svg></time></div></div></div></div></a></div>
+  <div class="w"><p class="nota">Anuncio y resultados reales de Fly Clean, del 31 de octubre al 17 de noviembre de 2026. Las otras pláticas son demostraciones. Cada giro es distinto.</p></div>
+</section>
+
 <section class="sec dos" id="servicios"><div class="w">
-  <h2>¿Cuál te pasa?</h2>
+  <h2>¿Qué frena tus ventas?</h2>
   <nav class="par" aria-label="Elige tu problema">
-    <a href="servicios.html#anuncios" data-pr="nadie"><div class="bz" aria-hidden="true"><span><s></s></span><span><s></s></span><span><s></s></span></div><b>Casi nadie me escribe</b><em>Te traemos mensajes</em><strong>$1,500 <small>al mes</small></strong></a>
-    <a href="servicios.html#asistente" data-pr="no_compran"><div class="bz ll" aria-hidden="true"><span><s></s><u>3</u></span><span><s></s><u>1</u></span><span><s></s><u>2</u></span></div><b>Me escriben y no compran</b><em>Vendemos por ti</em><strong>$7,000 <small>al mes</small></strong></a>
+    <a href="servicios.html#anuncios" data-pr="nadie"><div class="bz" aria-hidden="true"><span><s></s></span><span><s></s></span><span><s></s></span></div><b>Casi nadie me escribe</b><em>Te traemos interesados</em><strong>$1,500 <small>al mes</small></strong></a>
+    <a href="servicios.html#asistente" data-pr="no_compran"><div class="bz ll" aria-hidden="true"><span><s></s><u>3</u></span><span><s></s><u>1</u></span><span><s></s><u>2</u></span></div><b>Me escriben y no compran</b><em>Te ayudamos a cerrar la venta</em><strong>$7,000 <small>al mes</small></strong></a>
   </nav>
 </div></section>
-
-<section class="anun" id="caso"><div class="w">
-  <svg id="campo" viewBox="0 0 200 90" role="img" aria-label="178 mensajes, 19 de ellos se volvieron clientes"><defs><pattern id="m" width="10" height="10" patternUnits="userSpaceOnUse"><path d="M2.4 1h5.2A1.4 1.4 0 0 1 9 2.4v3.4a1.4 1.4 0 0 1-1.4 1.4H4.2L2.2 9V7.2A1.4 1.4 0 0 1 1 5.8V2.4A1.4 1.4 0 0 1 2.4 1z" fill="#0a6b3d"/></pattern><pattern id="n" width="10" height="10" patternUnits="userSpaceOnUse"><path d="M2.4 1h5.2A1.4 1.4 0 0 1 9 2.4v3.4a1.4 1.4 0 0 1-1.4 1.4H4.2L2.2 9V7.2A1.4 1.4 0 0 1 1 5.8V2.4A1.4 1.4 0 0 1 2.4 1z" fill="#fff"/></pattern></defs><path fill="url(#m)" d="M0 0h200v80H0zM0 80h180v10H0z"/><g class="luz"><path fill="url(#n)" d="M0 0h190v10H0z"/></g></svg>
-  <div><h2>178 escribieron. 19 compraron.</h2>
-  <small>Negocio de limpieza, 31 de octubre al 17 de noviembre de 2026. $127 de anuncios por cliente, sin nuestra cuota. Cada giro es distinto.</small></div>
-</div></section>
-
 <span id="equipo"></span>
-<section class="sec yo" id="contacto"><div class="w">
-  <!-- LUGAR DE LA FOTO. Mientras no hay foto se ve el símbolo de la marca.
-       Para ponerla: sube equipo.webp a esta carpeta (cuadrada, 600 x 600, menos de 90 KB) y cambia la línea del <svg> por esta:
-       <img src="equipo.webp" alt="Carlos, de ProLink365" width="600" height="600" loading="lazy" decoding="async"> -->
-  <div class="foto">
-    <svg aria-hidden="true"><use href="#lg"/></svg>
-  </div>
-  <h2>Soy Carlos, de Los Mochis</h2>
-  <p class="sub">Cuéntame de tu negocio y te digo qué haría.</p>
-  <a class="bw" data-wa="cierre" href="https://wa.me/526681305828?text=Hola%20Carlos%2C%20quiero%20platicarte%20de%20mi%20negocio.%20Es%20de%3A%20" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#wa"/></svg>Escribirle a Carlos</a>
-</div></section>
 </main>
 <footer class="pie"><div class="w">
   <a class="logo" href="./" aria-label="ProLink365, inicio"><svg aria-hidden="true"><use href="#lg"/></svg><span>ProLink<b>365</b></span></a>
   <div class="co">
-    <a class="an" data-wa="pie" href="https://wa.me/526681305828?text=Hola%20Carlos%2C%20quiero%20platicarte%20de%20mi%20negocio.%20Es%20de%3A%20" target="_blank" rel="noopener">WhatsApp 668 130 5828</a>
+    <a class="an" data-wa="pie" href="https://wa.me/526681305828?text=Hola%2C%20quiero%20platicarte%20de%20mi%20negocio.%20Es%20de%3A%20" target="_blank" rel="noopener">WhatsApp 668 130 5828</a>
     <a class="an" href="mailto:carlosrope@prolink365.com.mx">carlosrope@prolink365.com.mx</a>
     <a href="servicios.html">Planes</a>
     <a href="demos.html">Demos</a>
@@ -243,41 +288,86 @@ button{font:inherit;color:inherit;cursor:pointer;touch-action:manipulation}
   </div>
   <p>© <span id="anio">2026</span> ProLink365. Los Mochis, Sinaloa.</p>
 </div></footer>
-<div class="bar" id="bar"><a class="bw" data-wa="barra" href="https://wa.me/526681305828?text=Hola%20Carlos%2C%20quiero%20platicarte%20de%20mi%20negocio.%20Es%20de%3A%20" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#wa"/></svg>Escribir por WhatsApp</a></div>
+<div class="bar" id="bar"><a class="bw" data-wa="barra" href="https://wa.me/526681305828?text=Hola%2C%20quiero%20platicarte%20de%20mi%20negocio.%20Es%20de%3A%20" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#wa"/></svg>Escribir por WhatsApp</a></div>
 
 <script>
 {
-const $=i=>document.getElementById(i);
-/* El ejemplo de la portada. Enlace directo por giro para los anuncios: prolink365.com.mx/?giro=taller (solar, seguros, limpieza, consultorio, salon).
-   Cada giro: quién escribe, qué pregunta, qué contesta el vendedor digital y cómo empieza el mensaje de WhatsApp. */
-const G={
-general:['Martín R.','¿Cuánto cuesta?','$1,200. ¿Te aparto mañana a las 4:00?'],
-solar:['Martín R.','¿Cuánto cuestan los paneles?','$52,000 ya instalados. Se apartan con $5,000, ¿te animas?','vendo paneles solares'],
-taller:['Lucía P.','¿Cuánto por un golpe?','Desde $12,000. Se aparta con $2,000, ¿vienes el lunes?','tengo un taller de carrocería'],
-seguros:['Karen L.','¿Cuánto por mi Sentra 2021?','$9,800 al año, amplia. ¿La contratas hoy?','vendo seguros de auto'],
-limpieza:['Patricia N.','¿Cuánto por lavar mi sala?','$850. ¿Te aparto mañana a las 4:00?','tengo un negocio de limpieza a domicilio'],
-consultorio:['Marisol F.','¿Cuánto la consulta?','$600. ¿Te aparto mañana a las 9:00?','tengo un consultorio'],
-salon:['Fernanda I.','¿Cuánto cuesta el tinte?','$1,200. ¿Te aparto mañana a las 11:30?','tengo un salón de belleza']};
-const lista=([n,q,r])=>{
-  const b=(s,h,t,c='',x='')=>`<p class="${c}" style="animation-delay:${s}s">${t}${x}${h?`<time>${h}</time>`:''}</p>`;
-  return `<header><i aria-hidden="true">${n[0]}</i>${n}<small>Ejemplo</small></header>`+
-  `<div class="cv no">${b(.2,'10:42 pm',q)}${b(1.2,'10:58 pm','¿Hola?')}${b(2.1,'','Al día siguiente','d')}${b(2.8,'9:05 am','Ya compré en otro lado')}</div><p class="fin no" style="animation-delay:3.6s">Perdiste la venta</p>`+
-  `<div class="cv si">${b(0,'10:42 pm',q)}${b(.7,'10:42 pm',r,'o')}${b(1.9,'10:44 pm','Sí, ya transferí<br>','','<span class="ad">Comprobante.pdf</span>')}</div><p class="fin si" style="animation-delay:2.8s">Mandó su pago. Tú lo revisas.</p>`};
-let giro='sin elegir',reloj=0,tocado=false;
-const pide=new URLSearchParams(location.search).get('giro'),hero=$('inicio');
-if(pide&&pide!=='general'&&Object.hasOwn(G,pide)){
-  giro=pide;$('lista').innerHTML=lista(G[pide]);
-  document.querySelector('[data-wa=portada]').href='https://wa.me/526681305828?text='+encodeURIComponent(`Hola Carlos, ${G[pide][3]} y quiero el vendedor digital.`);
+const u=(n,c='')=>`<svg${c?` class="${c}"`:''} aria-hidden="true"><use href="#w-${n}"/></svg>`;
+/* Mensajes: in = cliente, out = negocio, dia = separador. pdf y papel son archivos. */
+const PDF=(hoja,nombre,peso)=>`<span class="pv"><span class="hoja">${hoja}</span></span><span class="ar">${u('pdf')}<span><b>${nombre}</b><small>1 página • ${peso} • PDF</small></span></span>`;
+const PAGO=(monto,que)=>PDF(`<span class="ok" style="border:0;padding:0;margin:0 0 4px;justify-content:flex-start">Transferencia exitosa</span><b>${monto}</b><span><u style="text-decoration:none">Concepto</u><u style="text-decoration:none">${que}</u></span>`,'Comprobante.pdf','84 kB');
+const msj=(m,ant)=>m.dia?`<span class="dia">${m.dia}</span>`:`<div class="m ${m.de}${m.tipo?' '+m.tipo:''}${ant!==m.de?' col':''}">${m.x}<time${m.visto?' class="vis"':''}>${m.h}${m.de==='out'?u('vis'):''}</time></div>`;
+const cab=(n,av,sub='en línea')=>`<div class="cab">${u('atras')}<i style="--av:${av}" aria-hidden="true">${n.replace(/^Tu /,'')[0].toUpperCase()}</i><span><b>${n}</b><small>${sub}</small></span><span class="ic">${u('video')}${u('tel')}${u('mas')}</span></div>`;
+const ent=`<div class="ent"><span>${u('cara')}Mensaje${u('clip')}${u('cam')}</span>${u('mic')}</div>`;
+const $=i=>document.getElementById(i),quieto=matchMedia('(prefers-reduced-motion:reduce)').matches;
+class Chat{
+  constructor(caja){this.c=caja;this.de=''}
+  limpia(){this.c.innerHTML='';this.de=''}
+  pon(m,anima=true){
+    const antes=this.c.offsetHeight;
+    this.c.insertAdjacentHTML('beforeend',msj(m,this.de));this.de=m.dia?'':m.de;
+    if(!anima||quieto)return;
+    const e=this.c.lastElementChild,d=this.c.offsetHeight-antes,s='cubic-bezier(.2,.8,.3,1)';
+    if(d>0)this.c.animate([{transform:`translateY(${d}px)`},{transform:'none'}],{duration:260,easing:s});
+    e.animate([{opacity:0,scale:.86},{opacity:1,scale:1}],{duration:240,easing:s});
+  }
 }
-function prende(si){hero.classList.toggle('on',si);$('prende').setAttribute('aria-checked',si)}
-$('prende').addEventListener('click',()=>{tocado=true;clearTimeout(reloj);prende(!hero.classList.contains('on'));if(window.gtag)gtag('event','prende_vendedor',{estado:hero.classList.contains('on')?'prendido':'apagado',giro})});
-/* Una sola vez: primero se ve cómo se pierde la venta y luego se prende solo, si nadie lo tocó. */
-if(!matchMedia('(prefers-reduced-motion:reduce)').matches)new IntersectionObserver((es,o)=>{
-  clearTimeout(reloj);
-  if(es[0].isIntersecting&&!tocado)reloj=setTimeout(()=>{o.disconnect();if(!tocado)prende(true)},7000);
-},{threshold:.6}).observe($('tab'));
-new IntersectionObserver((es,o)=>{if(es[0].isIntersecting){o.disconnect();$('campo').classList.add('ver')}},{threshold:.5}).observe($('campo'));
+/* Película: aplica lo que toca en cada segundo. Se detiene cuando no se ve y se puede adelantar. */
+class Cine{
+  constructor(o){Object.assign(this,{t:0,i:0,corre:false,vuelta:true},o);this.limpia();
+    new IntersectionObserver(e=>{this.corre=e[0].isIntersecting;this.ult=0;if(this.corre)this.anda()},{threshold:.25}).observe(this.vista)}
+  anda(){if(this.raf)return;const f=n=>{this.raf=0;if(!this.corre||this.pausa)return;if(document.hidden)this.ult=0;const d=this.ult?Math.min(100,n-this.ult):0;this.ult=n;this.hasta(this.t+d/1000);this.raf=requestAnimationFrame(f)};this.raf=requestAnimationFrame(f)}
+  hasta(t,anima=true){
+    if(t>=this.dur){if(this.vuelta){this.limpia();this.i=0;t=0}else{t=this.dur;this.pausa=true}}
+    if(t<this.t&&t){this.limpia();this.i=0;anima=false}
+    this.t=t;while(this.i<this.pasos.length&&this.pasos[this.i][0]<=t){this.pasos[this.i][1](anima);this.i++}
+    this.avance&&this.avance(t);
+  }
+  ve(t){this.limpia();this.i=0;this.t=0;this.pausa=false;this.ult=0;this.hasta(t,false);this.anda()}
+}
+/* Los chats de la portada. Enlace directo por giro para los anuncios: prolink365.com.mx/?giro=taller (solar, seguros, limpieza, consultorio, salon).
+   Cada giro: cliente, color, pregunta, precio, respuesta completa, pago, concepto, cómo se pierde y cómo empieza el mensaje de WhatsApp. */
+const G={
+general:['Martín','#3f7fb5','¿Cuánto cuesta la sala gris?','$12,900','$12,900. La apartas con $2,000.','$2,000','Sala gris','Ya la compré en otro lado'],
+solar:['Martín','#3f7fb5','¿Cuánto cuestan los paneles?','$52,000','$52,000 ya instalados. Se apartan con $5,000.','$5,000','Paneles','Ya los aparté con otro','vendo paneles solares'],
+taller:['Lucía','#b0578d','¿Cuánto por un golpe?','Desde $12,000','Desde $12,000. Se aparta con $2,000.','$2,000','Reparación','Ya aparté en otro taller','tengo un taller de carrocería'],
+seguros:['Karen','#c07a2c','¿Cuánto por mi Sentra 2021?','$9,800 al año','$9,800 al año, amplia. ¿La contratas hoy?','$9,800','Seguro','Ya contraté en otro lado','vendo seguros de auto'],
+limpieza:['Patricia','#5b8f4b','¿Cuánto por lavar mi sala?','$850','$850. ¿Te aparto mañana a las 4:00?','$850','Lavado','Ya aparté con otros','tengo un negocio de limpieza a domicilio'],
+consultorio:['Marisol','#7b5ea7','¿Cuánto cuesta la consulta?','$600','$600. ¿Te aparto mañana a las 9:00?','$600','Consulta','Ya saqué cita en otro lado','tengo un consultorio'],
+salon:['Fernanda','#b0578d','¿Cuánto cuesta el tinte?','$1,200','$1,200. ¿Te aparto mañana a las 11:30?','$1,200','Tinte','Ya aparté en otro lado','tengo un salón de belleza']};
+const n=(x,h)=>({de:'in',x,h}),o=(x,h)=>({de:'out',x,h,visto:1});
+const chats=g=>({
+ a:[n(g[2],'10:42 p.m.'),n('¿Hola?','10:58 p.m.'),{dia:'Hoy'},o(g[3],'9:05 a.m.'),n(g[7],'9:06 a.m.')],
+ b:[n(g[2],'10:42 p.m.'),o(g[4],'10:42 p.m.'),n('Sí, ¿a qué cuenta?','10:44 p.m.'),o('Te la paso','10:44 p.m.'),{de:'in',tipo:'pdf',x:PAGO(g[5],g[6]),h:'10:47 p.m.'}]});
+let giro='sin elegir';
+const pide=new URLSearchParams(location.search).get('giro');
+if(pide&&pide!=='general'&&Object.hasOwn(G,pide)){
+  giro=pide;document.querySelectorAll('.qn').forEach(e=>e.innerHTML=cab(G[pide][0],G[pide][1]));
+  document.querySelector('[data-wa=portada]').href='https://wa.me/526681305828?text='+encodeURIComponent(`Hola, ${G[pide][8]} y quiero el vendedor digital.`);
+}
+const {a:S,b:C}=chats(G[giro]||G.general),A=new Chat($('a')),B=new Chat($('b')),hero=$('inicio'),rel=$('rel');
+const pon=(i,t,c='')=>{$(i).className='va '+c;$(i).textContent=t};
+/* Un solo reloj para los dos chats: marca la hora del mensaje que se está viendo. Entre las 11 de la noche y las 8 de la mañana avanza hora por hora. */
+const hora=(h,t,sol)=>{rel.children[1].textContent=h;rel.children[2].textContent=t;rel.querySelector('use').setAttribute('href',sol?'#w-sol':'#w-luna')};
+const NOCHE=['11:00 p.m.','12:00 a.m.','1:00 a.m.','2:00 a.m.','3:00 a.m.','4:00 a.m.','5:00 a.m.','6:00 a.m.','7:00 a.m.','8:00 a.m.'];
+const cine=new Cine({vista:$('tab'),dur:28.5,
+ limpia(){A.limpia();B.limpia();hora('10:42 p.m.','Ya cerraste');pon('va','');pon('vb','');hero.classList.remove('noche')},
+ pasos:[
+ [.6,x=>{A.pon(S[0],x);B.pon(C[0],x)}],
+ [2,x=>{B.pon(C[1],x);pon('vb','Respuesta al momento','ok');pon('va','Sin respuesta')}],
+ [4.6,x=>{hora('10:44 p.m.','Ya cerraste');B.pon(C[2],x)}],
+ [6,x=>B.pon(C[3],x)],
+ [8,x=>{hora('10:47 p.m.','Ya cerraste');B.pon(C[4],x)}],
+ [9.2,()=>pon('vb','Ya mandó su pago','bien')],
+ [11,x=>{hora('10:58 p.m.','Ya cerraste');A.pon(S[1],x)}],
+ ...NOCHE.map((h,i)=>[12.8+i*.5,()=>{hero.classList.add('noche');hora(h,'De noche',i>7);if(i)pon('va',i+(i>1?' horas':' hora')+' sin respuesta')}]),
+ [17.8,x=>{hero.classList.remove('noche');hora('9:00 a.m.','Abres el negocio',1);pon('va','10 horas sin respuesta');A.pon(S[2],x)}],
+ [19.4,x=>{hora('9:05 a.m.','Abres el negocio',1);A.pon(S[3],x);pon('vb','Solo revisas el pago','bien')}],
+ [21.4,x=>{hora('9:06 a.m.','Abres el negocio',1);A.pon(S[4],x)}],
+ [22.8,()=>pon('va','Compró en otro lado','mal')]]});
+if(quieto){cine.ve(23);cine.pausa=true}
 document.querySelector('.par').addEventListener('click',e=>{const a=e.target.closest('a');if(a&&window.gtag)gtag('event','elige_problema',{problema:a.dataset.pr,giro})});
+document.querySelector('.car').addEventListener('click',e=>{const a=e.target.closest('a');if(a&&window.gtag)gtag('event','ve_ejemplo',{ejemplo:a.dataset.ej,giro})});
 $('anio').textContent=new Date().getFullYear();
 /* La barra de WhatsApp sale cuando ningún otro botón de WhatsApp está a la vista. */
 const vistos=new Set(),ojo=new IntersectionObserver(es=>{es.forEach(e=>vistos[e.isIntersecting?'add':'delete'](e.target));$('bar').classList.toggle('on',!vistos.size)});
